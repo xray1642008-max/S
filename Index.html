@@ -1,0 +1,2438 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE REBIRTH CHALLENGE | 90-Day Rebirth Challenge — BAT BOY JLHL</title>
+    <meta name="theme-color" content="#060608">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="REBIRTH 90">
+    <link rel="manifest" id="pwa-manifest-link">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#060608',
+                        obsidian: '#0a0a0d',
+                        charcoal: '#141419',
+                        graphite: '#262630',
+                        ruled: '#1a1a22',
+                        crimson: {
+                            500: '#ef4444',
+                            600: '#dc2626',
+                            700: '#b91c1c',
+                            900: '#450a0a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Cairo & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #060608;
+            color: #f3f4f6;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .journal-paper {
+            background-color: #0d0d11;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        .ruled-lines {
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent,
+                transparent 31px,
+                rgba(255, 255, 255, 0.06) 31px,
+                rgba(255, 255, 255, 0.06) 32px
+            );
+            line-height: 32px;
+        }
+
+        .wisdom-banner {
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(220, 38, 38, 0.05),
+                rgba(220, 38, 38, 0.05) 10px,
+                rgba(10, 10, 13, 0.9) 10px,
+                rgba(10, 10, 13, 0.9) 20px
+            );
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262630;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #dc2626;
+        }
+
+        .shadow-crimson-sm {
+            box-shadow: 0 4px 14px -2px rgba(220, 38, 38, 0.35);
+        }
+
+        .tab-active {
+            background-color: #dc2626;
+            color: #ffffff;
+            border-color: #dc2626;
+            box-shadow: 0 4px 16px -2px rgba(220, 38, 38, 0.45);
+        }
+
+        .chapter-active {
+            background-color: #dc2626;
+            color: #ffffff;
+            border-color: #ef4444;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-crimson-600 selection:text-white">
+
+    <!-- ========================================================================= -->
+    <!-- COMMERCIAL ACTIVATION GATE (SHOWN UNTIL BUYER ENTERS ACTIVATION CODE)     -->
+    <!-- ========================================================================= -->
+    <div id="activation-gate" class="hidden fixed inset-0 z-[100] bg-void journal-paper flex items-center justify-center p-4 overflow-y-auto">
+        <div class="max-w-md w-full bg-obsidian border border-crimson-600/60 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-x-0 top-0 h-1 bg-crimson-600"></div>
+
+            <!-- BAT BOY JLHL Emblem -->
+            <div class="flex flex-col items-center text-center space-y-2">
+                <svg viewBox="0 0 420 110" class="w-52 h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M126 30 C100 26, 74 16, 48 4 L54 11 L44 10 L56 19 L48 20 L65 28 L58 31 L78 39 L70 42 L92 48 L84 52 L106 55 L98 60 L118 62 L112 66 L128 68" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M62 17 L76 26 L69 29 L88 37 L81 40 L103 46" stroke="#dc2626" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M294 30 C320 26, 346 16, 372 4 L366 11 L376 10 L364 19 L372 20 L355 28 L362 31 L342 39 L350 42 L328 48 L336 52 L314 55 L322 60 L302 62 L308 66 L292 68" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M358 17 L344 26 L351 29 L332 37 L339 40 L317 46" stroke="#dc2626" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M134 72 C124 88, 110 100, 90 108 L102 102 L98 108 L115 98 L112 103 L128 90 L126 95 L140 80" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M286 72 C296 88, 310 100, 330 108 L318 102 L322 108 L305 98 L308 103 L292 90 L294 95 L280 80" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="210" y="38" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-weight="900" font-size="22" letter-spacing="3">BAT BOY</text>
+                    <path d="M148 50 L168 48 L188 51 L210 47 L232 51 L252 48 L272 50" stroke="#dc2626" stroke-width="1.4" stroke-linecap="round"/>
+                    <text x="210" y="75" text-anchor="middle" fill="#dc2626" font-family="JetBrains Mono, monospace" font-weight="900" font-size="24" letter-spacing="5">JLHL</text>
+                </svg>
+
+                <h2 dir="ltr" class="font-mono text-base sm:text-lg font-black tracking-widest text-white uppercase">
+                    THE REBIRTH CHALLENGE
+                </h2>
+                <p class="text-xs text-gray-400 leading-relaxed">
+                    "THERE IS SOMETHING INSIDE YOU THAT WANTS TO BE BORN."
+                </p>
+            </div>
+
+            <form onsubmit="submitActivationGate(event)" class="space-y-4">
+                <div>
+                    <label for="gate-warrior-name" class="block text-xs font-bold text-gray-300 mb-1.5">اسم المحارب (اسمك أو لقبك داخل التحدي):</label>
+                    <input type="text" id="gate-warrior-name" required placeholder="Your name" class="w-full bg-void border border-graphite rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-crimson-600">
+                </div>
+
+                <div>
+                    <label for="gate-access-code" class="block text-xs font-bold text-gray-300 mb-1.5">كود التفعيل :</label>
+                    <input type="text" id="gate-access-code" dir="ltr" required placeholder="Your code" class="w-full bg-void border border-graphite rounded-xl px-3.5 py-2.5 text-sm font-mono uppercase text-center tracking-widest text-white placeholder-gray-600 focus:outline-none focus:border-crimson-600">
+                </div>
+
+                <div id="gate-error-msg" class="hidden text-xs text-crimson-500 bg-crimson-900/20 border border-crimson-600/40 rounded-xl p-2.5 text-center font-bold">
+                    كود التفعيل غير صحيح! تأكد من الكود المرسل إليك.
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-black tracking-wide shadow-crimson-sm transition-all">
+                    دخول النظام وبدء التحدي (ENTER SYSTEM)
+                </button>
+            </form>
+
+            <div class="text-center border-t border-graphite pt-3">
+                <span class="font-mono text-[10px] text-gray-500 uppercase tracking-widest">OFFICIAL EDITION BY BAT BOY JLHL</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Compact Clean Sticky Header -->
+    <header class="sticky top-0 z-40 bg-void/95 backdrop-blur-md border-b border-graphite">
+        <div class="max-w-[1440px] mx-auto px-3 sm:px-6 py-2 flex flex-col gap-2">
+
+            <!-- Top Bar: Brand + Center Emblem + Chapters & Streak -->
+            <div class="flex flex-wrap items-center justify-between gap-2">
+
+                <!-- Right Brand Title -->
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-charcoal border border-crimson-600/60 flex items-center justify-center shadow-crimson-sm shrink-0 p-1">
+                        <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="44" stroke="#dc2626" stroke-width="2" stroke-opacity="0.5"/>
+                            <path d="M50 18 C44 28, 44 40, 50 52 C56 40, 56 28, 50 18 Z" fill="#dc2626"/>
+                            <path d="M46 34 C30 28, 16 20, 8 14 C14 30, 22 44, 38 52 C26 52, 18 48, 12 44 C20 58, 34 66, 48 68 Z" fill="#e5e7eb"/>
+                            <path d="M54 34 C70 28, 84 20, 92 14 C86 30, 78 44, 62 52 C74 52, 82 48, 88 44 C80 58, 66 66, 52 68 Z" fill="#dc2626"/>
+                            <path d="M50 52 L43 76 L50 86 L57 76 Z" fill="#ffffff"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h1 dir="ltr" class="text-xs sm:text-sm font-mono font-black tracking-wider text-white uppercase leading-tight text-right">
+                                THE REBIRTH CHALLENGE
+                            </h1>
+                            <span id="header-warrior-badge" class="font-mono text-[10px] font-bold bg-crimson-900/30 text-crimson-500 border border-crimson-600/40 px-2 py-0.5 rounded">
+                                WARRIOR
+                            </span>
+                        </div>
+                        <p id="header-motto-text" class="text-[10px] sm:text-[11px] text-gray-300 font-semibold">
+                            "من لا يتحرك لا ينتبه للسلاسل المقيد بها"
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Center Compact Thorny Sigil: BAT BOY JLHL -->
+                <div class="hidden md:flex items-center justify-center select-none" title="BAT BOY JLHL">
+                    <svg viewBox="0 0 420 110" class="w-48 xl:w-56 h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M126 30 C100 26, 74 16, 48 4 L54 11 L44 10 L56 19 L48 20 L65 28 L58 31 L78 39 L70 42 L92 48 L84 52 L106 55 L98 60 L118 62 L112 66 L128 68" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M62 17 L76 26 L69 29 L88 37 L81 40 L103 46" stroke="#dc2626" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M294 30 C320 26, 346 16, 372 4 L366 11 L376 10 L364 19 L372 20 L355 28 L362 31 L342 39 L350 42 L328 48 L336 52 L314 55 L322 60 L302 62 L308 66 L292 68" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M358 17 L344 26 L351 29 L332 37 L339 40 L317 46" stroke="#dc2626" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M134 72 C124 88, 110 100, 90 108 L102 102 L98 108 L115 98 L112 103 L128 90 L126 95 L140 80" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M286 72 C296 88, 310 100, 330 108 L318 102 L322 108 L305 98 L308 103 L292 90 L294 95 L280 80" stroke="#f3f4f6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M134 24 L137 18 L139 25 L146 21 L143 28 L149 31 L143 35 L149 40 L142 44 L136 47 L133 42 L134 34 L131 29 Z M138 27 L138 32 L142 30 Z M138 37 L138 42 L143 39 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M159 19 L162 14 L165 20 L170 32 L174 44 L169 45 L167 39 L157 39 L154 45 L150 43 L155 31 Z M162 25 L159 34 L165 34 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M174 21 L183 18 L192 21 L189 25 L185 24 L186 45 L182 48 L179 45 L180 24 L175 25 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M214 21 L218 17 L224 20 L222 27 L227 31 L221 36 L225 42 L218 46 L213 43 L215 33 Z M218 24 L218 29 L221 27 Z M218 35 L218 41 L221 38 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M239 18 L246 22 L248 32 L245 43 L238 46 L232 41 L231 30 L234 21 Z M239 24 L236 31 L239 40 L243 32 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M252 20 L256 19 L261 29 L267 18 L271 21 L264 34 L264 46 L260 48 L258 45 L259 34 Z" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+                        <path d="M148 50 L168 48 L188 51 L210 47 L232 51 L252 48 L272 50" stroke="#dc2626" stroke-width="1.25" stroke-linecap="round"/>
+                        <path d="M150 56 L161 54 L160 74 L155 82 L146 80 L144 74 L149 73 L151 77 L155 76 L155 60 L149 60 Z" stroke="#ffffff" stroke-width="1.35" stroke-linejoin="round"/>
+                        <path d="M172 54 L176 52 L177 74 L188 74 L190 79 L172 80 L170 75 Z" stroke="#ffffff" stroke-width="1.35" stroke-linejoin="round"/>
+                        <path d="M200 53 L204 51 L205 63 L215 63 L216 51 L220 53 L220 80 L216 82 L215 68 L205 68 L204 82 L200 80 Z" stroke="#ffffff" stroke-width="1.35" stroke-linejoin="round"/>
+                        <path d="M232 54 L236 52 L237 74 L249 74 L251 79 L232 80 L230 75 Z" stroke="#ffffff" stroke-width="1.35" stroke-linejoin="round"/>
+                        <path d="M164 84 L186 80 L210 87 L234 80 L256 84" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <!-- Left Controls: Chapters + Streak + Progress + Settings -->
+                <div class="flex items-center gap-1.5 sm:gap-2 mr-auto lg:mr-0">
+                    <!-- 3 Chapters Switcher -->
+                    <div class="inline-flex bg-obsidian p-0.5 rounded-xl border border-graphite">
+                        <button type="button" onclick="selectChapter(1)" id="ch-btn-1" class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border border-transparent">
+                            فصل ١
+                        </button>
+                        <button type="button" onclick="selectChapter(2)" id="ch-btn-2" class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border border-transparent">
+                            فصل ٢
+                        </button>
+                        <button type="button" onclick="selectChapter(3)" id="ch-btn-3" class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border border-transparent">
+                            فصل ٣
+                        </button>
+                    </div>
+
+                    <!-- Streak Badge -->
+                    <div class="bg-obsidian border border-crimson-600/40 px-2 py-1 rounded-xl flex items-center gap-1" title="سلسلة الالتزام الحالية / أطول سلسلة">
+                        <span class="text-[11px]">🔥</span>
+                        <span id="header-streak-badge" class="font-mono text-[11px] font-black text-white">0d</span>
+                    </div>
+
+                    <!-- Share Achievement Card Button -->
+                    <button type="button" onclick="openShareCardModal()" class="px-2.5 py-1 rounded-xl bg-crimson-600/20 hover:bg-crimson-600 border border-crimson-600/60 text-[11px] font-bold text-crimson-500 hover:text-white transition-all flex items-center gap-1" title="توليد بطاقة إنجازك لمشاركتها">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z"/></svg>
+                        <span class="hidden sm:inline" data-i18n="shareCard">بطاقة الإنجاز</span>
+                    </button>
+
+                    <!-- Language Toggle Button (AR / EN) -->
+                    <button type="button" onclick="toggleLanguageMode()" id="lang-toggle-btn" class="px-2 py-1 rounded-xl bg-obsidian border border-graphite text-[11px] font-mono font-black text-crimson-500 hover:text-white hover:border-crimson-600 transition-colors" title="Switch Language / تبديل اللغة">
+                        EN
+                    </button>
+
+                    <!-- Bat Sound Toggle Button -->
+                    <button type="button" onclick="toggleBatSoundMode()" id="sound-toggle-btn" class="px-2 py-1 rounded-xl bg-obsidian border border-graphite text-[11px] font-bold text-gray-300 hover:text-white hover:border-crimson-600 transition-colors flex items-center gap-1" title="صوت الخفاش الهادئ / Bat Sound">
+                        <span id="sound-toggle-icon">🦇</span>
+                    </button>
+
+                    <!-- Global Progress Counter -->
+                    <div class="bg-obsidian border border-graphite px-2.5 py-1 rounded-xl flex items-center gap-1.5">
+                        <span id="global-progress-badge" class="font-mono text-[11px] font-bold text-white">0/90</span>
+                        <div class="hidden sm:block w-8 h-1.5 bg-charcoal rounded-full overflow-hidden">
+                            <div id="global-progress-bar" class="h-full bg-crimson-600 transition-all duration-300" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Button -->
+                    <button type="button" onclick="toggleSettingsModal()" id="sync-status-btn" class="p-1.5 rounded-xl bg-obsidian border border-graphite text-gray-300 hover:text-white hover:border-crimson-600 transition-colors flex items-center gap-1.5" title="الإعدادات">
+                        <span id="sync-status-dot" class="w-2 h-2 rounded-full bg-crimson-600"></span>
+                        <span id="sync-status-text" class="hidden sm:inline" data-i18n="settings">الإعدادات</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bottom Row: 3 Main Views + Open Notebook Spread Mode -->
+            <div class="flex flex-wrap items-center justify-center gap-2 pt-1.5 border-t border-graphite/60">
+                <nav class="flex items-center gap-1 bg-obsidian p-1 rounded-xl border border-graphite overflow-x-auto max-w-full">
+                    <button type="button" onclick="switchView('daily')" id="nav-daily" class="tab-active flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border border-transparent transition-all whitespace-nowrap">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/></svg>
+                        <span data-i18n="navDaily">اللحظة اليومية</span>
+                    </button>
+                    <button type="button" onclick="switchView('charts')" id="nav-charts" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white border border-transparent transition-all whitespace-nowrap">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
+                        <span data-i18n="navCharts">المتتبع والنوم</span>
+                    </button>
+                    <button type="button" onclick="switchView('goals')" id="nav-goals" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white border border-transparent transition-all whitespace-nowrap">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+                        <span data-i18n="navGoals">الأهداف والكتب</span>
+                    </button>
+                </nav>
+
+                <!-- Full Open Notebook Spread Mode Button -->
+                <button type="button" onclick="switchView('spread')" id="nav-spread" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-charcoal hover:border-crimson-600 border border-graphite text-xs font-bold text-gray-200 transition-all whitespace-nowrap" title="عرض صفحتي الدفتر معاً">
+                    <svg class="w-3.5 h-3.5 text-crimson-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+                    <span data-i18n="navSpread">عرض الدفتر الكامل</span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-1 max-w-[1440px] w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
+
+        <!-- Never Miss Twice Alert Banner -->
+        <div id="never-miss-twice-alert" class="hidden bg-crimson-900/25 border border-crimson-600 rounded-2xl p-3.5 sm:px-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <span class="font-mono text-xs font-black bg-crimson-600 text-white px-2.5 py-1 rounded-lg shrink-0">RULE: NEVER MISS TWICE</span>
+                <p id="never-miss-twice-msg" class="text-xs sm:text-sm font-bold text-gray-100">
+                    تنبيه: تم تسجيل يوم 404. مسموح بالوقوع يوماً واحداً، ممنوع يومين متتاليين — عُد للانضباط فوراً!
+                </p>
+            </div>
+            <span class="font-mono text-[11px] text-crimson-500 font-bold shrink-0">BAT BOY JLHL DISCIPLINE</span>
+        </div>
+
+        <!-- Story Chapter + Rank Progression Banner -->
+        <section class="bg-obsidian border border-graphite rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative overflow-hidden">
+            <div class="absolute inset-y-0 right-0 w-1.5 bg-crimson-600"></div>
+            <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2">
+                    <span id="banner-chapter-badge" class="font-mono text-[11px] font-bold uppercase tracking-widest bg-crimson-600 text-white px-2.5 py-0.5 rounded">CHAPTER 01</span>
+                    <span id="story-rank-badge" dir="ltr" class="font-mono text-[11px] font-black uppercase tracking-wider bg-charcoal text-crimson-500 border border-crimson-600/50 px-2.5 py-0.5 rounded">
+                        RANK I: AWAKENING
+                    </span>
+                    <span id="banner-chapter-title" class="text-sm sm:text-base font-black text-white">الفصل ١: الانطلاقة والتأسيس (الأيام ٠١ - ٣٠)</span>
+                </div>
+                <p id="banner-chapter-desc" class="text-xs text-gray-400">
+                    كسر قيود التسويف وبناء الانضباط اليومي الصارم سطراً بسطر.
+                </p>
+            </div>
+
+            <!-- Chapter & Streak Quick Stats -->
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 bg-void border border-graphite px-4 py-2.5 rounded-xl shrink-0">
+                <div class="text-center">
+                    <span data-i18n="statStreak" class="block text-[10px] text-gray-500 font-bold">سلسلة الالتزام</span>
+                    <span id="banner-streak-val" class="font-mono text-sm font-black text-white">٠ي <span class="text-[10px] text-gray-500 font-normal">(أطول: ٠)</span></span>
+                </div>
+                <div class="h-6 w-px bg-graphite"></div>
+                <div class="text-center">
+                    <span data-i18n="statDone" class="block text-[10px] text-gray-500 font-bold">أيام منجزة</span>
+                    <span id="banner-done-count" class="font-mono text-sm font-black text-white">٠/٣٠</span>
+                </div>
+                <div class="h-6 w-px bg-graphite"></div>
+                <div class="text-center">
+                    <span data-i18n="stat404" class="block text-[10px] text-gray-500 font-bold">أخطاء ٤٠٤</span>
+                    <span id="banner-404-count" class="font-mono text-sm font-black text-crimson-500">٠</span>
+                </div>
+                <div class="h-6 w-px bg-graphite"></div>
+                <div class="text-center">
+                    <span data-i18n="statSleep" class="block text-[10px] text-gray-500 font-bold">متوسط النوم</span>
+                    <span id="banner-avg-sleep" class="font-mono text-sm font-black text-gray-200">٠.٠س</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Workspace Grid -->
+        <div id="workspace-grid" class="grid grid-cols-1 gap-6">
+
+            <!-- ================================================================= -->
+            <!-- SECTION 1: DAILY MOMENT (Notebook Ruled Lines 01-30 + 404 Marker) -->
+            <!-- ================================================================= -->
+            <section id="section-daily" class="journal-paper border border-graphite rounded-2xl overflow-hidden flex flex-col shadow-2xl">
+                <!-- Notebook Page Header -->
+                <div class="bg-obsidian/90 border-b border-graphite px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <span data-i18n="dailyBadge" class="font-mono text-xs font-black tracking-widest text-crimson-500 uppercase border border-crimson-600/40 bg-crimson-900/20 px-2.5 py-1 rounded">
+                            اللحظة اليومية
+                        </span>
+                        <span data-i18n="dailySub" class="text-xs sm:text-sm font-bold text-gray-300 hidden sm:inline">سجل اللحظات</span>
+                    </div>
+
+                    <!-- Mini Centered BAT BOY JLHL Emblem on Page Header -->
+                    <div class="flex items-center justify-center opacity-90" title="BAT BOY JLHL">
+                        <svg viewBox="0 0 260 64" class="w-28 sm:w-36 h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M74 18 C52 15, 32 8, 12 2 L18 8 L10 8 L22 15 L15 17 L32 23 L25 26 L44 30 L38 34 L56 36" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M186 18 C208 15, 228 8, 248 2 L242 8 L250 8 L238 15 L245 17 L228 23 L235 26 L216 30 L222 34 L204 36" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M80 42 C72 52, 62 58, 50 62 L60 56 L58 61 L72 51" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M180 42 C188 52, 198 58, 210 62 L200 56 L202 61 L188 51" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+                            <text x="130" y="25" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-weight="800" font-size="13" letter-spacing="2">BAT BOY</text>
+                            <text x="130" y="45" text-anchor="middle" fill="#dc2626" font-family="JetBrains Mono, monospace" font-weight="900" font-size="14" letter-spacing="3">JLHL</text>
+                        </svg>
+                    </div>
+
+                    <div id="daily-404-hint" class="text-[11px] text-gray-400">
+                        اضغط <span class="text-crimson-500 font-mono font-bold">٤٠٤</span> ليوم ضائع
+                    </div>
+                </div>
+
+                <!-- 30 Numbered Ruled Rows for Active Chapter -->
+                <div id="daily-lines-list" class="divide-y divide-ruled px-2 sm:px-4 py-1 max-h-[760px] overflow-y-auto">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Notebook Footer Wisdom -->
+                <div class="wisdom-banner border-t border-graphite px-4 py-2.5 text-center">
+                    <p id="footer-wisdom-1" class="text-[11px] sm:text-xs font-bold text-gray-300 tracking-wide">
+                        "زينة العقل تلزم الدرب و تمنع من الزلات"
+                    </p>
+                </div>
+            </section>
+
+            <!-- ================================================================= -->
+            <!-- SECTION 2: CHARTS (12-Habit Matrix + Sleep Graph + Correlation)   -->
+            <!-- ================================================================= -->
+            <section id="section-charts" class="journal-paper border border-graphite rounded-2xl overflow-hidden flex flex-col shadow-2xl">
+                <!-- Header -->
+                <div class="bg-obsidian/90 border-b border-graphite px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                        <span data-i18n="trackerBadge" class="font-mono text-xs font-black tracking-widest text-crimson-500 uppercase border border-crimson-600/40 bg-crimson-900/20 px-2.5 py-1 rounded">
+                            متتبع العادات
+                        </span>
+                        <span data-i18n="trackerSub" class="text-xs sm:text-sm font-bold text-gray-300">جدول العادات (٣٠ يوماً)</span>
+                    </div>
+
+                    <!-- Legend for X and / -->
+                    <div id="habit-legend" class="flex items-center gap-3 text-[11px] text-gray-400">
+                        <span class="flex items-center gap-1"><strong class="font-mono text-white bg-crimson-600/20 border border-crimson-600/50 px-1.5 rounded">X</strong> مكتمل</span>
+                        <span class="flex items-center gap-1"><strong class="font-mono text-crimson-500 bg-charcoal border border-graphite px-1.5 rounded">/</strong> جزئي</span>
+                        <span class="flex items-center gap-1"><strong class="font-mono text-gray-600 px-1">·</strong> فارغ</span>
+                    </div>
+                </div>
+
+                <!-- Interactive 12-Habit Matrix Grid -->
+                <div class="overflow-x-auto border-b border-graphite">
+                    <table class="w-full border-collapse text-right">
+                        <thead id="habit-matrix-head" class="bg-obsidian text-[11px] font-mono text-gray-400">
+                            <!-- Days 01..30 -->
+                        </thead>
+                        <tbody id="habit-matrix-body" class="divide-y divide-ruled text-xs">
+                            <!-- 12 Habits rows -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Quick Add Custom Habit Bar -->
+                <form onsubmit="addCustomHabit(event)" class="bg-obsidian/60 px-4 py-2.5 border-b border-graphite flex items-center gap-2">
+                    <input type="text" id="new-habit-input" placeholder="أضف عادة جديدة إلى الجدول..." class="flex-1 bg-void border border-graphite rounded-xl px-3 py-1.5 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                    <button type="submit" id="add-habit-btn" class="px-3 py-1.5 rounded-xl bg-charcoal hover:bg-crimson-600 text-white text-xs font-bold border border-graphite hover:border-crimson-600 transition-colors">
+                        + إضافة
+                    </button>
+                </form>
+
+                <!-- Sleep Mode Line Graph -->
+                <div class="p-4 sm:p-5 space-y-3 flex-1 flex flex-col justify-between">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span data-i18n="sleepBadge" class="font-mono text-xs font-black tracking-widest text-white uppercase bg-charcoal border border-graphite px-2.5 py-1 rounded">
+                                وضع النوم
+                            </span>
+                            <span data-i18n="sleepSub" class="text-xs text-gray-400">منحنى ساعات النوم (٤س - ٩س+)</span>
+                        </div>
+
+                        <!-- Quick Sleep Logger for Any Day in Chapter -->
+                        <div class="flex items-center gap-2 bg-obsidian border border-graphite px-2.5 py-1 rounded-xl">
+                            <label for="sleep-day-select" data-i18n="sleepDayLabel" class="text-[11px] text-gray-400">يوم:</label>
+                            <select id="sleep-day-select" onchange="syncSleepSelect()" class="bg-charcoal text-white font-mono text-xs rounded px-1.5 py-0.5 border border-graphite focus:outline-none"></select>
+                            <label for="sleep-hours-select" data-i18n="sleepHrsLabel" class="text-[11px] text-gray-400">الساعات:</label>
+                            <select id="sleep-hours-select" onchange="updateSleepFromSelect()" class="bg-charcoal text-crimson-500 font-mono font-bold text-xs rounded px-1.5 py-0.5 border border-graphite focus:outline-none">
+                                <option value="4">4h</option>
+                                <option value="5">5h</option>
+                                <option value="6">6h</option>
+                                <option value="7">7h</option>
+                                <option value="8">8h</option>
+                                <option value="9">9h+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Interactive SVG Line Chart -->
+                    <div class="w-full overflow-x-auto bg-void/90 border border-graphite rounded-xl p-3">
+                        <svg id="sleep-svg-chart" viewBox="0 0 780 195" class="w-full min-w-[600px] h-auto select-none"></svg>
+                    </div>
+
+                    <!-- Sleep vs. Habit Discipline Correlation Chart -->
+                    <div class="bg-void/90 border border-graphite rounded-xl p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span data-i18n="corrBadge" class="font-mono text-[11px] font-black text-crimson-500 uppercase bg-crimson-900/20 border border-crimson-600/40 px-2 py-0.5 rounded">
+                                    النوم × الانضباط
+                                </span>
+                                <span data-i18n="corrSub" class="text-xs font-bold text-gray-200">تأثير ساعات النوم على نسبة التزامك بالعادات</span>
+                            </div>
+                            <span id="optimal-sleep-insight" class="text-[11px] text-gray-400 font-semibold">سجّل ساعات نومك وعاداتك لرؤية التحليل</span>
+                        </div>
+                        <div id="sleep-discipline-bars" class="grid grid-cols-6 gap-2 pt-1">
+                            <!-- Populated via JS -->
+                        </div>
+                        <div id="wake-comparison-box" class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                            <!-- Early vs Late Wake Comparison -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notebook Footer Wisdom -->
+                <div class="wisdom-banner border-t border-graphite px-4 py-2.5 text-center">
+                    <p id="footer-wisdom-2" class="text-[11px] sm:text-xs font-bold text-gray-300 tracking-wide">
+                        "زينة العقل تلزم الدرب و تمنع من الزلات"
+                    </p>
+                </div>
+            </section>
+
+            <!-- ================================================================= -->
+            <!-- SECTION 3: GOALS, WEEKLY CHECKPOINTS, CALENDAR & LIBRARY          -->
+            <!-- ================================================================= -->
+            <section id="section-goals" class="hidden space-y-6">
+
+                <!-- Top Row: Mini Calendar + Mind/Body/Soul Cloud + Notes -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+                    <!-- Mini Chapter Calendar & Mind/Body/Soul Pillars -->
+                    <div class="lg:col-span-5 bg-obsidian border border-graphite rounded-2xl p-5 flex flex-col justify-between gap-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span data-i18n="calBadge" class="font-mono text-xs font-black uppercase tracking-wider text-crimson-500">تقويم الفصل</span>
+                                <span data-i18n="calHint" class="text-[11px] text-gray-400">اضغط على اليوم لتبديل حالة ٤٠٤</span>
+                            </div>
+                            <div id="mini-calendar-grid" class="grid grid-cols-6 gap-2"></div>
+                        </div>
+
+                        <!-- Mind / Body / Soul Cloud Badges -->
+                        <div class="bg-void border border-graphite rounded-2xl p-4">
+                            <span data-i18n="pillarsTitle" class="block text-[11px] font-bold text-gray-400 mb-2.5 text-center">أركان التوازن في الفصل</span>
+                            <div class="flex items-center justify-center gap-3">
+                                <button type="button" onclick="togglePillar('mind')" id="pillar-mind" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold border border-graphite bg-charcoal text-gray-300 transition-all">
+                                    Mind
+                                </button>
+                                <button type="button" onclick="togglePillar('body')" id="pillar-body" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold border border-graphite bg-charcoal text-gray-300 transition-all">
+                                    Body
+                                </button>
+                                <button type="button" onclick="togglePillar('soul')" id="pillar-soul" class="px-3.5 py-1.5 rounded-full text-xs font-mono font-bold border border-graphite bg-charcoal text-gray-300 transition-all">
+                                    Soul
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notes Cloud Box (Ruled Lines) -->
+                    <div class="lg:col-span-7 journal-paper border border-graphite rounded-2xl p-5 flex flex-col justify-between">
+                        <div class="flex items-center justify-between mb-2">
+                            <span data-i18n="notesBadge" class="font-mono text-xs font-black uppercase tracking-wider text-white bg-crimson-600 px-2.5 py-0.5 rounded">الملاحظات والتأملات</span>
+                            <span data-i18n="notesSub" class="text-[11px] text-gray-400">ملاحظات الفصل الحرة</span>
+                        </div>
+                        <textarea
+                            id="chapter-cloud-notes"
+                            oninput="saveChapterNotes(this.value)"
+                            rows="7"
+                            placeholder="اكتب هنا ملاحظاتك، الدروس المستفادة، أو مراجعتك لهذا الفصل..."
+                            class="w-full bg-transparent ruled-lines text-sm text-gray-100 placeholder-gray-600 focus:outline-none resize-none px-2"
+                        ></textarea>
+                    </div>
+                </div>
+
+                <!-- Weekly Checkpoints -->
+                <div class="bg-obsidian border border-graphite rounded-2xl p-5 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-graphite pb-3">
+                        <div class="flex items-center gap-2">
+                            <span data-i18n="weeklyBadge" class="font-mono text-xs font-black uppercase tracking-wider bg-crimson-600 text-white px-2.5 py-0.5 rounded">المحطات الأسبوعية</span>
+                            <h3 data-i18n="weeklyTitle" class="text-sm sm:text-base font-black text-white">مراجعة نهاية كل أسبوع (محطات التقييم)</h3>
+                        </div>
+                        <span data-i18n="weeklySub" class="text-xs text-gray-400">قيّم أداءك كل ٧ أيام لتصحيح المسار فوراً</span>
+                    </div>
+                    <div id="weekly-checkpoints-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- 4 Weekly Checkpoint Cards rendered via JS -->
+                    </div>
+                </div>
+
+                <!-- Middle Row: Weekly, Monthly, and 3-Month (90-Day) Goals Hierarchy -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-obsidian border border-graphite rounded-2xl p-5 flex flex-col gap-3">
+                        <div class="flex items-center justify-between border-b border-graphite pb-2.5">
+                            <h3 data-i18n="goalsWeekly" class="text-sm font-black text-white">أهداف الأسبوع</h3>
+                            <span data-i18n="tagWeekly" class="font-mono text-[10px] text-crimson-500 bg-crimson-900/20 border border-crimson-600/30 px-2 py-0.5 rounded">أسبوعي</span>
+                        </div>
+                        <form onsubmit="addGoalItem(event, 'weekly')" class="flex gap-2">
+                            <input type="text" id="goal-input-weekly" placeholder="أضف هدفاً للأسبوع..." class="flex-1 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <button type="submit" class="px-3 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">+</button>
+                        </form>
+                        <div id="goals-list-weekly" class="space-y-2 max-h-60 overflow-y-auto"></div>
+                    </div>
+
+                    <div class="bg-obsidian border border-graphite rounded-2xl p-5 flex flex-col gap-3">
+                        <div class="flex items-center justify-between border-b border-graphite pb-2.5">
+                            <h3 data-i18n="goalsMonthly" class="text-sm font-black text-white">أهداف الشهر (الفصل)</h3>
+                            <span data-i18n="tagMonthly" class="font-mono text-[10px] text-crimson-500 bg-crimson-900/20 border border-crimson-600/30 px-2 py-0.5 rounded">شهري</span>
+                        </div>
+                        <form onsubmit="addGoalItem(event, 'monthly')" class="flex gap-2">
+                            <input type="text" id="goal-input-monthly" placeholder="أضف هدفاً للشهر..." class="flex-1 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <button type="submit" class="px-3 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">+</button>
+                        </form>
+                        <div id="goals-list-monthly" class="space-y-2 max-h-60 overflow-y-auto"></div>
+                    </div>
+
+                    <div class="bg-obsidian border border-crimson-600/40 rounded-2xl p-5 flex flex-col gap-3">
+                        <div class="flex items-center justify-between border-b border-graphite pb-2.5">
+                            <h3 data-i18n="goalsQuarter" class="text-sm font-black text-white">أهداف الـ ٣ شهور (٩٠ يوماً)</h3>
+                            <span id="tag-90days" class="font-mono text-[10px] text-white bg-crimson-600 px-2 py-0.5 rounded">٩٠ يوماً</span>
+                        </div>
+                        <form onsubmit="addGoalItem(event, 'quarter')" class="flex gap-2">
+                            <input type="text" id="goal-input-quarter" placeholder="أضف هدفاً مصيرياً..." class="flex-1 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <button type="submit" class="px-3 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">+</button>
+                        </form>
+                        <div id="goals-list-quarter" class="space-y-2 max-h-60 overflow-y-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Bottom Row: Books & Podcasts Library -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="bg-obsidian border border-graphite rounded-2xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 data-i18n="booksTitle" class="text-base font-black text-white">كتاب الشهر والكتب المقروءة</h3>
+                                <p data-i18n="booksSub" class="text-xs text-gray-400">سجّل الكتب وأهم فكرة خرجت بها</p>
+                            </div>
+                            <span data-i18n="booksBadge" class="font-mono text-xs text-crimson-500 font-bold">الكتب</span>
+                        </div>
+
+                        <form onsubmit="addBookItem(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+                            <input type="text" id="book-title" placeholder="اسم الكتاب..." required class="sm:col-span-5 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <input type="text" id="book-author" placeholder="المؤلف..." class="sm:col-span-4 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <button type="submit" id="add-book-btn" class="sm:col-span-3 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">+ إضافة كتاب</button>
+                            <input type="text" id="book-takeaway" placeholder="أهم درس أو اقتباس من الكتاب (اختياري)..." class="sm:col-span-12 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-gray-200 placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                        </form>
+
+                        <div id="books-list" class="space-y-2.5 max-h-72 overflow-y-auto"></div>
+                    </div>
+
+                    <div class="bg-obsidian border border-graphite rounded-2xl p-5 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 data-i18n="podsTitle" class="text-base font-black text-white">البودكاست والحلقات الملهمة</h3>
+                                <p data-i18n="podsSub" class="text-xs text-gray-400">قائمة البودكاست التي تتابعها وأبرز الأفكار</p>
+                            </div>
+                            <span data-i18n="podsBadge" class="font-mono text-xs text-crimson-500 font-bold">البودكاست</span>
+                        </div>
+
+                        <form onsubmit="addPodcastItem(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+                            <input type="text" id="pod-title" placeholder="عنوان الحلقة..." required class="sm:col-span-5 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <input type="text" id="pod-show" placeholder="اسم البودكاست..." class="sm:col-span-4 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                            <button type="submit" id="add-pod-btn" class="sm:col-span-3 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold">+ إضافة حلقة</button>
+                            <input type="text" id="pod-takeaway" placeholder="ملخص الفكرة أو الخطوة العملية..." class="sm:col-span-12 bg-void border border-graphite rounded-xl px-3 py-2 text-xs text-gray-200 placeholder-gray-500 focus:outline-none focus:border-crimson-600">
+                        </form>
+
+                        <div id="podcasts-list" class="space-y-2.5 max-h-72 overflow-y-auto"></div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-2">
+        <div class="bg-charcoal border border-crimson-600 text-white px-4 py-2 rounded-full shadow-2xl flex items-center gap-2 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-crimson-600"></span>
+            <span id="toast-message">تم الحفظ</span>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-obsidian border border-graphite rounded-2xl max-w-md w-full p-6 space-y-5 shadow-2xl my-8">
+            <div class="flex items-center justify-between border-b border-graphite pb-3">
+                <h3 data-i18n="settings" class="text-base font-black text-white">الإعدادات</h3>
+                <button type="button" onclick="toggleSettingsModal()" class="text-gray-400 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <!-- User Name Customization -->
+            <div class="bg-void border border-graphite rounded-xl p-4 space-y-2.5">
+                <div class="flex items-center justify-between">
+                    <span data-i18n="userLabel" class="text-xs font-black text-white">اليوزر</span>
+                    <span data-i18n="userTag" class="font-mono text-[10px] text-crimson-500">المستخدم</span>
+                </div>
+                <div class="flex gap-2">
+                    <input type="text" id="settings-warrior-name" placeholder="اكتب اسم اليوزر..." class="flex-1 bg-charcoal border border-graphite rounded-xl px-3 py-2 text-xs text-white placeholder-gray-600 focus:outline-none focus:border-crimson-600">
+                    <button type="button" onclick="updateWarriorNameFromSettings()" id="save-user-btn" class="px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-bold transition-colors">
+                        حفظ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Backup Only -->
+            <div class="space-y-2.5">
+                <button type="button" onclick="exportJsonBackup()" id="export-backup-btn" class="w-full py-2.5 px-4 rounded-xl bg-charcoal hover:bg-graphite text-white text-xs font-bold border border-graphite flex items-center justify-center gap-2 transition-colors">
+                    <span>تحميل نسخة احتياطية (JSON)</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- SHAREABLE ACHIEVEMENT CARD MODAL (AESTHETIC BLACK/RED/WHITE EXPORT)        -->
+    <!-- ========================================================================= -->
+    <div id="share-card-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-obsidian border border-graphite rounded-2xl max-w-md w-full p-5 space-y-4 shadow-2xl my-8">
+            <div class="flex items-center justify-between border-b border-graphite pb-3">
+                <h3 data-i18n="cardModalTitle" class="text-sm sm:text-base font-black text-white">بطاقة إنجازك</h3>
+                <button type="button" onclick="closeShareCardModal()" class="text-gray-400 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <div class="flex items-center justify-center gap-2">
+                <button type="button" onclick="renderShareCardCanvas('dark')" id="theme-dark-btn" class="px-3 py-1 rounded-lg bg-void border border-crimson-600 text-[11px] font-bold text-white">أسود × أحمر</button>
+                <button type="button" onclick="renderShareCardCanvas('crimson')" id="theme-crimson-btn" class="px-3 py-1 rounded-lg bg-crimson-600 border border-crimson-500 text-[11px] font-bold text-white">أحمر × أسود</button>
+                <button type="button" onclick="renderShareCardCanvas('paper')" id="theme-paper-btn" class="px-3 py-1 rounded-lg bg-gray-200 border border-gray-400 text-[11px] font-bold text-black">ورقي أبيض</button>
+            </div>
+
+            <div class="flex justify-center bg-void p-2 rounded-xl border border-graphite">
+                <canvas id="share-card-canvas" width="720" height="900" class="w-full max-w-[300px] h-auto rounded-lg shadow-xl"></canvas>
+            </div>
+
+            <button type="button" onclick="downloadShareCardPng()" id="download-card-btn" class="w-full py-3 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs sm:text-sm font-black shadow-crimson-sm transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
+                <span>تحميل البطاقة كصورة (PNG) للمشاركة</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        (function purgeLegacyData() {
+            var oldKeys = [
+                'rebirth_90_batboy_jlhl_v2',
+                'rebirth_90_journal_v1',
+                'rebirth_90_data_v1',
+                'rebirth_90_state'
+            ];
+            for (var i = 0; i < oldKeys.length; i++) {
+                try { localStorage.removeItem(oldKeys[i]); } catch (e) {}
+            }
+        })();
+
+        var STORAGE_KEY = 'rebirth_90_batboy_jlhl_clean_v4';
+        var ACTIVATION_KEY = 'rebirth_90_activated_v1';
+        var LANG_KEY = 'rebirth_90_lang_v1';
+        var SOUND_KEY = 'rebirth_90_bat_sound_v1';
+
+        var currentLang = (function () {
+            try { return localStorage.getItem(LANG_KEY) === 'en' ? 'en' : 'ar'; } catch (e) { return 'ar'; }
+        })();
+
+        var batSoundEnabled = (function () {
+            try { return localStorage.getItem(SOUND_KEY) !== 'off'; } catch (e) { return true; }
+        })();
+
+        function localizeDigits(input) {
+            var str = String(input);
+            if (currentLang === 'ar') {
+                return str.replace(/[0-9]/g, function (d) {
+                    return '٠١٢٣٤٥٦٧٨٩'[Number(d)];
+                });
+            }
+            return str.replace(/[٠-٩]/g, function (d) {
+                return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+            });
+        }
+
+        var UI_TEXT = {
+            ar: {
+                shareCard: 'بطاقة الإنجاز',
+                settings: 'الإعدادات',
+                navDaily: 'اللحظة اليومية',
+                navCharts: 'المتتبع والنوم',
+                navGoals: 'الأهداف والكتب',
+                navSpread: 'عرض الدفتر الكامل',
+                soundOn: 'تم تشغيل صوت الخفاش الهادئ',
+                soundOff: 'تم كتم صوت الخفاش',
+                langSwitched: 'تم التبديل إلى العربية',
+                motto: '"من لا يتحرك لا ينتبه للسلاسل المقيد بها"',
+                chPrefix: 'فصل',
+                statStreak: 'سلسلة الالتزام',
+                statDone: 'أيام منجزة',
+                stat404: 'أخطاء ٤٠٤',
+                statSleep: 'متوسط النوم',
+                bestLabel: 'أطول',
+                dayUnit: 'ي',
+                hourUnit: 'س',
+                dailyBadge: 'اللحظة اليومية',
+                dailySub: 'سجل اللحظات',
+                daily404Hint: 'اضغط <span class="text-crimson-500 font-mono font-bold">٤٠٤</span> ليوم ضائع',
+                momentPlaceholder: 'اكتب لحظة اليوم أو أبرز إنجاز...',
+                moment404Placeholder: 'يوم تشتت أو ضياع ٤٠٤',
+                wakeDefault: '⏰ الصحيان',
+                wakeEarly: '☀️ بدري',
+                wakeLate: '🌙 متأخر',
+                sleepUntracked: '💤 --',
+                wisdom1: '"زينة العقل تلزم الدرب و تمنع من الزلات"',
+                wisdom2: '"زينة العقل تلزم الدرب و تمنع من الزلات"',
+                trackerBadge: 'متتبع العادات',
+                trackerSub: 'جدول العادات (٣٠ يوماً)',
+                legendDone: 'مكتمل',
+                legendPartial: 'جزئي',
+                legendEmpty: 'فارغ',
+                habitCol: 'العادة / الانضباط اليومي',
+                newHabitPh: 'أضف عادة جديدة إلى الجدول...',
+                addHabitBtn: '+ إضافة',
+                habitAdded: 'تمت إضافة العادة للجدول',
+                sleepBadge: 'وضع النوم',
+                sleepSub: 'منحنى ساعات النوم (٤س - ٩س+)',
+                sleepDayLabel: 'يوم:',
+                sleepHrsLabel: 'الساعات:',
+                sleepDayOption: 'يوم',
+                corrBadge: 'النوم × الانضباط',
+                corrSub: 'تأثير ساعات النوم على نسبة التزامك بالعادات',
+                corrPrompt: 'سجّل ساعات نومك وعاداتك لرؤية التحليل',
+                corrBest: 'أعلى التزام عند النوم <strong class="text-white font-mono">{hrs}</strong> بمتوسط <strong class="text-crimson-500 font-mono">{pct}%</strong>',
+                earlyDaysTitle: 'أيام الصحيان بدري ({count} يوم)',
+                lateDaysTitle: 'أيام الصحيان متأخر ({count} يوم)',
+                avgHabitsSub: 'متوسط إنجاز العادات',
+                calBadge: 'تقويم الفصل',
+                calHint: 'اضغط على اليوم لتبديل حالة ٤٠٤',
+                pillarsTitle: 'أركان التوازن في الفصل',
+                notesBadge: 'الملاحظات والتأملات',
+                notesSub: 'ملاحظات الفصل الحرة',
+                notesPh: 'اكتب هنا ملاحظاتك، الدروس المستفادة، أو مراجعتك لهذا الفصل...',
+                weeklyBadge: 'المحطات الأسبوعية',
+                weeklyTitle: 'مراجعة نهاية كل أسبوع (محطات التقييم)',
+                weeklySub: 'قيّم أداءك كل ٧ أيام لتصحيح المسار فوراً',
+                weekCardTitle: 'الأسبوع {num} ({start} - {end})',
+                weekWinLabel: 'أكبر إنجاز هذا الأسبوع:',
+                weekWinPh: 'ما الذي نجحت فيه؟',
+                weekFixLabel: 'نقطة الضعف وخطة الإصلاح:',
+                weekFixPh: 'ماذا ستُحسّن الأسبوع القادم؟',
+                goalsWeekly: 'أهداف الأسبوع',
+                goalsMonthly: 'أهداف الشهر (الفصل)',
+                goalsQuarter: 'أهداف الـ ٣ شهور (٩٠ يوماً)',
+                tagWeekly: 'أسبوعي',
+                tagMonthly: 'شهري',
+                tag90Days: '٩٠ يوماً',
+                goalPhWeekly: 'أضف هدفاً للأسبوع...',
+                goalPhMonthly: 'أضف هدفاً للشهر...',
+                goalPhQuarter: 'أضف هدفاً مصيرياً...',
+                noGoals: 'لا توجد أهداف مضافة بعد.',
+                booksTitle: 'كتاب الشهر والكتب المقروءة',
+                booksSub: 'سجّل الكتب وأهم فكرة خرجت بها',
+                booksBadge: 'الكتب',
+                bookTitlePh: 'اسم الكتاب...',
+                bookAuthorPh: 'المؤلف...',
+                addBookBtn: '+ إضافة كتاب',
+                bookTakeawayPh: 'أهم درس أو اقتباس من الكتاب (اختياري)...',
+                noBooks: 'أضف كتاب الشهر أو الكتب التي تقرأها خلال الـ ٩٠ يوماً.',
+                bookDone: 'مكتمل ✓',
+                bookReading: 'قيد القراءة',
+                bookAdded: 'تمت إضافة الكتاب',
+                podsTitle: 'البودكاست والحلقات الملهمة',
+                podsSub: 'قائمة البودكاست التي تتابعها وأبرز الأفكار',
+                podsBadge: 'البودكاست',
+                podTitlePh: 'عنوان الحلقة...',
+                podShowPh: 'اسم البودكاست...',
+                addPodBtn: '+ إضافة حلقة',
+                podTakeawayPh: 'ملخص الفكرة أو الخطوة العملية...',
+                noPods: 'سجّل حلقات البودكاست الملهمة وأهم الفوائد منها.',
+                podDone: 'تم الاستماع ✓',
+                podQueue: 'قائمة الاستماع',
+                podAdded: 'تم حفظ حلقة البودكاست',
+                userLabel: 'اليوزر',
+                userTag: 'المستخدم',
+                userPh: 'اكتب اسم اليوزر...',
+                saveBtn: 'حفظ',
+                userUpdated: 'تم تحديث اليوزر: ',
+                exportBtn: 'تحميل نسخة احتياطية (JSON)',
+                exportDone: 'تم تحميل النسخة الاحتياطية',
+                cardModalTitle: 'بطاقة إنجازك',
+                themeDark: 'أسود × أحمر',
+                themeCrimson: 'أحمر × أسود',
+                themePaper: 'ورقي أبيض',
+                downloadCardBtn: 'تحميل البطاقة كصورة (PNG) للمشاركة',
+                cardDownloaded: 'تم تحميل بطاقة الإنجاز جاهزة للمشاركة!',
+                alert2x404: 'تحذير أحمر: تم كسر قاعدة اليومين ({count} أيام ٤٠٤ متتالية)! أوقف النزيف الآن وابدأ اليوم التالي بانضباط كامل.',
+                alert1x404: 'تنبيه قاعدة اليومين: اليوم {day} مسجل ٤٠٤. مسموح بالوقوع يوماً واحداً، ممنوع يومين متتاليين!'
+            },
+            en: {
+                shareCard: 'Achievement Card',
+                settings: 'Settings',
+                navDaily: 'Daily Moment',
+                navCharts: 'Habit & Sleep Charts',
+                navGoals: 'Goals & Library',
+                navSpread: 'Full Notebook Spread',
+                soundOn: 'Soft bat chirp sound enabled',
+                soundOff: 'Bat sound muted',
+                langSwitched: 'Switched to English',
+                motto: '"Those who do not move do not notice the chains they wear"',
+                chPrefix: 'Chapter',
+                statStreak: 'Current Streak',
+                statDone: 'Days Logged',
+                stat404: '404 Errors',
+                statSleep: 'Avg Sleep',
+                bestLabel: 'Best',
+                dayUnit: 'd',
+                hourUnit: 'h',
+                dailyBadge: 'Daily Moment',
+                dailySub: 'Moments Log',
+                daily404Hint: 'Click <span class="text-crimson-500 font-mono font-bold">404</span> for a lost day',
+                momentPlaceholder: 'Write today\'s moment or top win...',
+                moment404Placeholder: 'Not Found 404 — off-track or lost day',
+                wakeDefault: '⏰ Wake',
+                wakeEarly: '☀️ Early',
+                wakeLate: '🌙 Late',
+                sleepUntracked: '💤 --',
+                wisdom1: '"Adornment of the mind keeps the path and prevents slips"',
+                wisdom2: '"Adornment of the mind keeps the path and prevents slips"',
+                trackerBadge: 'Habit Tracker',
+                trackerSub: 'Habit Grid (30 Days)',
+                legendDone: 'Done',
+                legendPartial: 'Partial',
+                legendEmpty: 'Empty',
+                habitCol: 'Habit / Daily Discipline',
+                newHabitPh: 'Add a new habit to the grid...',
+                addHabitBtn: '+ Add',
+                habitAdded: 'Habit added to the tracker',
+                sleepBadge: 'Sleep Mode',
+                sleepSub: 'Sleep Hours Curve (4h - 9h+)',
+                sleepDayLabel: 'Day:',
+                sleepHrsLabel: 'Hours:',
+                sleepDayOption: 'Day',
+                corrBadge: 'Sleep × Discipline',
+                corrSub: 'How sleep hours affect your habit consistency',
+                corrPrompt: 'Log your sleep hours and habits to see correlation insights',
+                corrBest: 'Peak consistency at <strong class="text-white font-mono">{hrs}</strong> averaging <strong class="text-crimson-500 font-mono">{pct}%</strong>',
+                earlyDaysTitle: 'Early Wake Days ({count}d)',
+                lateDaysTitle: 'Late Wake Days ({count}d)',
+                avgHabitsSub: 'Average habit completion',
+                calBadge: 'Chapter Calendar',
+                calHint: 'Click a day to toggle 404 status',
+                pillarsTitle: 'Chapter Balance Pillars',
+                notesBadge: 'Notes & Reflections',
+                notesSub: 'Free Chapter Notes',
+                notesPh: 'Write your notes, lessons learned, or chapter review here...',
+                weeklyBadge: 'Weekly Checkpoints',
+                weeklyTitle: 'End-of-Week Review (Evaluation Checkpoints)',
+                weeklySub: 'Rate your progress every 7 days and adjust course',
+                weekCardTitle: 'Week {num} ({start} - {end})',
+                weekWinLabel: 'Biggest win this week:',
+                weekWinPh: 'What did you execute well?',
+                weekFixLabel: 'Weakness & action plan:',
+                weekFixPh: 'What will you improve next week?',
+                goalsWeekly: 'Weekly Goals',
+                goalsMonthly: 'Monthly Goals (Chapter)',
+                goalsQuarter: '3-Month Goals (90 Days)',
+                tagWeekly: 'Weekly',
+                tagMonthly: 'Monthly',
+                tag90Days: '90 Days',
+                goalPhWeekly: 'Add a weekly goal...',
+                goalPhMonthly: 'Add a monthly goal...',
+                goalPhQuarter: 'Add a 90-day milestone goal...',
+                noGoals: 'No goals added yet.',
+                booksTitle: 'Book of the Month & Reading Log',
+                booksSub: 'Log books and your key takeaway',
+                booksBadge: 'Books',
+                bookTitlePh: 'Book title...',
+                bookAuthorPh: 'Author...',
+                addBookBtn: '+ Add Book',
+                bookTakeawayPh: 'Key lesson or quote from the book (optional)...',
+                noBooks: 'Add your book of the month or reading log for the 90 days.',
+                bookDone: 'Finished ✓',
+                bookReading: 'Reading',
+                bookAdded: 'Book added',
+                podsTitle: 'Podcasts & Inspiring Episodes',
+                podsSub: 'Track podcasts you follow and key takeaways',
+                podsBadge: 'Podcasts',
+                podTitlePh: 'Episode title...',
+                podShowPh: 'Podcast show...',
+                addPodBtn: '+ Add Episode',
+                podTakeawayPh: 'Summary of the idea or next action step...',
+                noPods: 'Log inspiring podcast episodes and key insights.',
+                podDone: 'Listened ✓',
+                podQueue: 'Listen Queue',
+                podAdded: 'Podcast episode saved',
+                userLabel: 'User',
+                userTag: 'Profile',
+                userPh: 'Enter your username...',
+                saveBtn: 'Save',
+                userUpdated: 'User updated: ',
+                exportBtn: 'Download Backup (JSON)',
+                exportDone: 'Backup downloaded',
+                cardModalTitle: 'Your Achievement Card',
+                themeDark: 'Black × Red',
+                themeCrimson: 'Red × Black',
+                themePaper: 'Paper White',
+                downloadCardBtn: 'Download Card as PNG to Share',
+                cardDownloaded: 'Achievement card downloaded and ready to share!',
+                alert2x404: 'Red Alert: Never Miss Twice broken ({count} consecutive 404 days)! Stop the slide and lock in discipline today.',
+                alert1x404: 'Never Miss Twice Alert: Day {day} is marked 404. One slip is allowed, never two in a row!'
+            }
+        };
+
+        var _batAudioCtx = null;
+        function playSoftBatChirp(kind) {
+            if (!batSoundEnabled) return;
+            try {
+                var AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                if (!_batAudioCtx) _batAudioCtx = new AudioCtx();
+                if (_batAudioCtx.state === 'suspended') {
+                    _batAudioCtx.resume().catch(function () {});
+                }
+
+                var now = _batAudioCtx.currentTime;
+                var osc = _batAudioCtx.createOscillator();
+                var gain = _batAudioCtx.createGain();
+                var filter = _batAudioCtx.createBiquadFilter();
+
+                filter.type = 'bandpass';
+                filter.frequency.setValueAtTime(kind === 'toggle' ? 1650 : 1950, now);
+                filter.Q.setValueAtTime(3.2, now);
+
+                osc.type = 'sine';
+                var startFreq = kind === 'toggle' ? 1350 : 1750;
+                var endFreq = kind === 'toggle' ? 1850 : 920;
+                osc.frequency.setValueAtTime(startFreq, now);
+                osc.frequency.exponentialRampToValueAtTime(endFreq, now + 0.085);
+
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.linearRampToValueAtTime(0.032, now + 0.015);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.095);
+
+                osc.connect(filter);
+                filter.connect(gain);
+                gain.connect(_batAudioCtx.destination);
+
+                osc.start(now);
+                osc.stop(now + 0.1);
+            } catch (e) {}
+        }
+
+        function updateSoundButtonUI() {
+            var btn = document.getElementById('sound-toggle-btn');
+            var icon = document.getElementById('sound-toggle-icon');
+            if (!btn || !icon) return;
+            if (batSoundEnabled) {
+                icon.textContent = '🦇';
+                btn.className = 'px-2 py-1 rounded-xl bg-obsidian border border-crimson-600/60 text-[11px] font-bold text-white hover:border-crimson-600 transition-colors flex items-center gap-1';
+            } else {
+                icon.textContent = '🔇';
+                btn.className = 'px-2 py-1 rounded-xl bg-obsidian border border-graphite text-[11px] font-bold text-gray-500 hover:text-gray-300 transition-colors flex items-center gap-1';
+            }
+        }
+
+        function toggleBatSoundMode() {
+            batSoundEnabled = !batSoundEnabled;
+            try { localStorage.setItem(SOUND_KEY, batSoundEnabled ? 'on' : 'off'); } catch (e) {}
+            updateSoundButtonUI();
+            if (batSoundEnabled) {
+                playSoftBatChirp('toggle');
+                showToast(UI_TEXT[currentLang].soundOn);
+            } else {
+                showToast(UI_TEXT[currentLang].soundOff);
+            }
+        }
+
+        function applyLanguageMode() {
+            var isEn = currentLang === 'en';
+            document.documentElement.lang = isEn ? 'en' : 'ar';
+            document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+
+            var langBtn = document.getElementById('lang-toggle-btn');
+            if (langBtn) langBtn.textContent = isEn ? 'AR' : 'EN';
+
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n');
+                if (dict[key]) el.textContent = dict[key];
+            });
+
+            var mottoEl = document.getElementById('header-motto-text');
+            if (mottoEl) mottoEl.textContent = dict.motto;
+
+            var hint404 = document.getElementById('daily-404-hint');
+            if (hint404) hint404.innerHTML = dict.daily404Hint;
+
+            var w1 = document.getElementById('footer-wisdom-1');
+            var w2 = document.getElementById('footer-wisdom-2');
+            if (w1) w1.textContent = dict.wisdom1;
+            if (w2) w2.textContent = dict.wisdom2;
+
+            var legendEl = document.getElementById('habit-legend');
+            if (legendEl) {
+                legendEl.innerHTML =
+                    '<span class="flex items-center gap-1"><strong class="font-mono text-white bg-crimson-600/20 border border-crimson-600/50 px-1.5 rounded">X</strong> ' + dict.legendDone + '</span>' +
+                    '<span class="flex items-center gap-1"><strong class="font-mono text-crimson-500 bg-charcoal border border-graphite px-1.5 rounded">/</strong> ' + dict.legendPartial + '</span>' +
+                    '<span class="flex items-center gap-1"><strong class="font-mono text-gray-600 px-1">·</strong> ' + dict.legendEmpty + '</span>';
+            }
+
+            var setPh = function (id, val) {
+                var el = document.getElementById(id);
+                if (el) el.placeholder = val;
+            };
+            var setTxt = function (id, val) {
+                var el = document.getElementById(id);
+                if (el) el.textContent = val;
+            };
+
+            setPh('new-habit-input', dict.newHabitPh);
+            setTxt('add-habit-btn', dict.addHabitBtn);
+            setPh('chapter-cloud-notes', dict.notesPh);
+            setPh('goal-input-weekly', dict.goalPhWeekly);
+            setPh('goal-input-monthly', dict.goalPhMonthly);
+            setPh('goal-input-quarter', dict.goalPhQuarter);
+            setPh('book-title', dict.bookTitlePh);
+            setPh('book-author', dict.bookAuthorPh);
+            setTxt('add-book-btn', dict.addBookBtn);
+            setPh('book-takeaway', dict.bookTakeawayPh);
+            setPh('pod-title', dict.podTitlePh);
+            setPh('pod-show', dict.podShowPh);
+            setTxt('add-pod-btn', dict.addPodBtn);
+            setPh('pod-takeaway', dict.podTakeawayPh);
+            setPh('settings-warrior-name', dict.userPh);
+            setTxt('save-user-btn', dict.saveBtn);
+            setTxt('export-backup-btn', dict.exportBtn);
+            setTxt('theme-dark-btn', dict.themeDark);
+            setTxt('theme-crimson-btn', dict.themeCrimson);
+            setTxt('theme-paper-btn', dict.themePaper);
+            setTxt('download-card-btn', dict.downloadCardBtn);
+            setTxt('tag-90days', dict.tag90Days);
+        }
+
+        function toggleLanguageMode() {
+            playSoftBatChirp('toggle');
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
+            renderAll();
+            showToast(UI_TEXT[currentLang].langSwitched);
+        }
+
+        document.addEventListener('click', function (evt) {
+            var target = evt.target && evt.target.closest ? evt.target.closest('button') : null;
+            if (!target) return;
+            if (target.id === 'sound-toggle-btn') return;
+            playSoftBatChirp('click');
+        });
+
+        var CHAPTER_INFO = {
+            1: {
+                badge: 'CHAPTER 01',
+                arTitle: 'الفصل ١: الانطلاقة والتأسيس (الأيام ٠١ - ٣٠)',
+                enTitle: 'Chapter 1: Awakening & Foundation (Days 01 - 30)',
+                arDesc: 'كسر قيود التسويف وبناء الانضباط اليومي الصارم سطراً بسطر.',
+                enDesc: 'Break procrastination chains and build daily discipline line by line.',
+                startDay: 1
+            },
+            2: {
+                badge: 'CHAPTER 02',
+                arTitle: 'الفصل ٢: الثبات وكسر السلاسل (الأيام ٣١ - ٦٠)',
+                enTitle: 'Chapter 2: Steadfastness & Chain Breaking (Days 31 - 60)',
+                arDesc: 'الاستمرار رغم فتور البدايات وترسيخ العادات في الظروف الصعبة.',
+                enDesc: 'Keep going when early excitement fades and lock habits into tough days.',
+                startDay: 31
+            },
+            3: {
+                badge: 'CHAPTER 03',
+                arTitle: 'الفصل ٣: الولادة الجديدة والسيادة (الأيام ٦١ - ٩٠)',
+                enTitle: 'Chapter 3: Rebirth & Mastery (Days 61 - 90)',
+                arDesc: 'حصاد ٩٠ يوماً من الانضباط والظهور بنسخة أصلب وأكثر وعياً.',
+                enDesc: 'Harvest 90 days of discipline and emerge sharper and more awake.',
+                startDay: 61
+            }
+        };
+
+        var DEFAULT_HABITS = [
+            { id: 'h1', arName: 'الاستيقاظ مبكراً', enName: 'Wake Up Early' },
+            { id: 'h2', arName: 'الصلاة / الورد اليومي', enName: 'Prayer / Daily Devotion' },
+            { id: 'h3', arName: 'الرياضة / الحركة البدنية', enName: 'Workout / Physical Training' },
+            { id: 'h4', arName: 'القراءة / التعلّم العميق', enName: 'Reading / Deep Learning' },
+            { id: 'h5', arName: 'العمل الأساسي المركّز', enName: 'Focused Core Work' },
+            { id: 'h6', arName: 'تجنب المشتتات / السوشيال', enName: 'No Distractions / Social Feed' },
+            { id: 'h7', arName: 'الالتزام بالنظام الغذائي', enName: 'Clean Diet Adherence' },
+            { id: 'h8', arName: 'شرب الماء الكافي', enName: 'Adequate Hydration' },
+            { id: 'h9', arName: 'تدوين اللحظة اليومية', enName: 'Log Daily Moment' },
+            { id: 'h10', arName: 'مراجعة الأهداف والخطط', enName: 'Review Goals & Plan' },
+            { id: 'h11', arName: 'الهدوء وضبط الانفعال', enName: 'Calm & Emotional Control' },
+            { id: 'h12', arName: 'النوم في موعد منضبط', enName: 'Disciplined Bedtime' }
+        ];
+
+        function getHabitDisplayName(habit) {
+            if (currentLang === 'en') {
+                return habit.enName || habit.name || habit.arName || '';
+            }
+            return habit.arName || habit.name || habit.enName || '';
+        }
+
+        function createInitialState() {
+            var days = {};
+            for (var d = 1; d <= 90; d++) {
+                days[d] = {
+                    moment: '',
+                    is404: false,
+                    sleep: 7,
+                    sleepLogged: false,
+                    wakeStatus: 'none',
+                    matrix: {}
+                };
+            }
+            return {
+                warriorName: 'WARRIOR',
+                activeChapter: 1,
+                days: days,
+                habits: DEFAULT_HABITS.slice(),
+                pillars: { mind: false, body: false, soul: false },
+                chapterNotes: { 1: '', 2: '', 3: '' },
+                weeklyReviews: {},
+                goals: { weekly: [], monthly: [], quarter: [] },
+                books: [],
+                podcasts: []
+            };
+        }
+
+        function loadState() {
+            var fallback = createInitialState();
+            try {
+                var raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return fallback;
+                var parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object') return fallback;
+                var merged = createInitialState();
+                merged.warriorName = parsed.warriorName || merged.warriorName;
+                merged.activeChapter = [1, 2, 3].indexOf(Number(parsed.activeChapter)) >= 0 ? Number(parsed.activeChapter) : 1;
+                if (parsed.days && typeof parsed.days === 'object') {
+                    for (var d = 1; d <= 90; d++) {
+                        if (parsed.days[d] && typeof parsed.days[d] === 'object') {
+                            merged.days[d] = Object.assign({}, merged.days[d], parsed.days[d]);
+                            if (!merged.days[d].matrix || typeof merged.days[d].matrix !== 'object') {
+                                merged.days[d].matrix = {};
+                            }
+                        }
+                    }
+                }
+                if (Array.isArray(parsed.habits) && parsed.habits.length > 0) merged.habits = parsed.habits;
+                if (parsed.pillars && typeof parsed.pillars === 'object') merged.pillars = Object.assign({}, merged.pillars, parsed.pillars);
+                if (parsed.chapterNotes && typeof parsed.chapterNotes === 'object') merged.chapterNotes = Object.assign({}, merged.chapterNotes, parsed.chapterNotes);
+                if (parsed.weeklyReviews && typeof parsed.weeklyReviews === 'object') merged.weeklyReviews = parsed.weeklyReviews;
+                if (parsed.goals && typeof parsed.goals === 'object') merged.goals = Object.assign({}, merged.goals, parsed.goals);
+                if (Array.isArray(parsed.books)) merged.books = parsed.books;
+                if (Array.isArray(parsed.podcasts)) merged.podcasts = parsed.podcasts;
+                return merged;
+            } catch (err) {
+                return fallback;
+            }
+        }
+
+        var state = loadState();
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            } catch (err) {}
+        }
+
+        function ensureDay(d) {
+            if (!state.days || typeof state.days !== 'object') state.days = {};
+            if (!state.days[d]) {
+                state.days[d] = {
+                    moment: '',
+                    is404: false,
+                    sleep: 7,
+                    sleepLogged: false,
+                    wakeStatus: 'none',
+                    matrix: {}
+                };
+            }
+            return state.days[d];
+        }
+
+        var _toastTimer = null;
+        function showToast(msg) {
+            var box = document.getElementById('toast-box');
+            var textEl = document.getElementById('toast-message');
+            if (!box || !textEl) return;
+            textEl.textContent = msg;
+            box.classList.remove('opacity-0', 'translate-y-2');
+            box.classList.add('opacity-100', 'translate-y-0');
+            if (_toastTimer) clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(function () {
+                box.classList.remove('opacity-100', 'translate-y-0');
+                box.classList.add('opacity-0', 'translate-y-2');
+            }, 2200);
+        }
+
+        function checkActivationGate() {
+            var gate = document.getElementById('activation-gate');
+            if (!gate) return;
+            var activated = false;
+            try { activated = localStorage.getItem(ACTIVATION_KEY) === 'true'; } catch (e) {}
+            if (!activated) {
+                gate.classList.remove('hidden');
+            } else {
+                gate.classList.add('hidden');
+            }
+        }
+
+        function submitActivationGate(e) {
+            e.preventDefault();
+            var nameInp = document.getElementById('gate-warrior-name');
+            var codeInp = document.getElementById('gate-access-code');
+            var errBox = document.getElementById('gate-error-msg');
+            var wName = (nameInp && nameInp.value ? nameInp.value : '').trim();
+            var code = (codeInp && codeInp.value ? codeInp.value : '').trim().toUpperCase();
+
+            var validPattern = /^JLHL-90-(0[1-9]|[1-9][0-9])$/;
+            if (!validPattern.test(code)) {
+                if (errBox) errBox.classList.remove('hidden');
+                return;
+            }
+            if (errBox) errBox.classList.add('hidden');
+            if (wName) state.warriorName = wName;
+            try { localStorage.setItem(ACTIVATION_KEY, 'true'); } catch (err) {}
+            saveState();
+            updateGlobalCounters();
+            var gate = document.getElementById('activation-gate');
+            if (gate) gate.classList.add('hidden');
+            showToast('تم تفعيل النظام بنجاح');
+        }
+
+        function setupPwaSupport() {
+            try {
+                var manifest = {
+                    name: 'THE REBIRTH CHALLENGE — BAT BOY JLHL',
+                    short_name: 'REBIRTH 90',
+                    start_url: '.',
+                    display: 'standalone',
+                    background_color: '#060608',
+                    theme_color: '#060608'
+                };
+                var blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+                var url = URL.createObjectURL(blob);
+                var link = document.getElementById('pwa-manifest-link');
+                if (link) link.href = url;
+            } catch (e) {}
+        }
+
+        function updateSyncStatusUI() {
+            var dot = document.getElementById('sync-status-dot');
+            if (dot) dot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+        }
+
+        var currentView = 'daily';
+
+        function selectChapter(ch) {
+            state.activeChapter = ch;
+            saveState();
+            renderAll();
+        }
+
+        function switchView(view) {
+            currentView = view;
+            applyViewLayout();
+        }
+
+        function applyViewLayout() {
+            var grid = document.getElementById('workspace-grid');
+            var secDaily = document.getElementById('section-daily');
+            var secCharts = document.getElementById('section-charts');
+            var secGoals = document.getElementById('section-goals');
+            if (!grid || !secDaily || !secCharts || !secGoals) return;
+
+            ['daily', 'charts', 'goals'].forEach(function (v) {
+                var navBtn = document.getElementById('nav-' + v);
+                if (!navBtn) return;
+                if (currentView !== 'spread' && currentView === v) {
+                    navBtn.className = 'tab-active flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition-all whitespace-nowrap';
+                } else {
+                    navBtn.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white border border-transparent transition-all whitespace-nowrap';
+                }
+            });
+
+            if (currentView === 'spread') {
+                grid.className = 'grid grid-cols-1 lg:grid-cols-2 gap-6 items-start';
+                secDaily.classList.remove('hidden');
+                secCharts.classList.remove('hidden');
+                secGoals.classList.add('hidden');
+            } else if (currentView === 'daily') {
+                grid.className = 'grid grid-cols-1 gap-6';
+                secDaily.classList.remove('hidden');
+                secCharts.classList.add('hidden');
+                secGoals.classList.add('hidden');
+            } else if (currentView === 'charts') {
+                grid.className = 'grid grid-cols-1 gap-6';
+                secDaily.classList.add('hidden');
+                secCharts.classList.remove('hidden');
+                secGoals.classList.add('hidden');
+            } else if (currentView === 'goals') {
+                grid.className = 'grid grid-cols-1 gap-6';
+                secDaily.classList.add('hidden');
+                secCharts.classList.add('hidden');
+                secGoals.classList.remove('hidden');
+            }
+        }
+
+        function computeStreakAndRankMetrics() {
+            var currentStreak = 0;
+            var bestStreak = 0;
+            var totalDisciplinedDays = 0;
+            var lastActiveDayIndex = 0;
+            var consecutive404 = 0;
+
+            for (var d = 1; d <= 90; d++) {
+                var dayObj = ensureDay(d);
+                var hasMoment = dayObj.moment && dayObj.moment.trim().length > 0 && dayObj.moment.trim() !== 'Not Found 404';
+                var hasHabit = Object.values(dayObj.matrix || {}).some(function (v) { return v > 0; });
+
+                if (dayObj.is404) {
+                    currentStreak = 0;
+                    lastActiveDayIndex = d;
+                    consecutive404++;
+                } else if (hasMoment || hasHabit) {
+                    currentStreak++;
+                    totalDisciplinedDays++;
+                    if (currentStreak > bestStreak) bestStreak = currentStreak;
+                    lastActiveDayIndex = d;
+                    consecutive404 = 0;
+                }
+            }
+
+            var rankLabel = 'RANK I: AWAKENING';
+            if (totalDisciplinedDays >= 61) {
+                rankLabel = 'RANK IV: REBORN';
+            } else if (totalDisciplinedDays >= 31) {
+                rankLabel = 'RANK III: IRON DISCIPLINE';
+            } else if (totalDisciplinedDays >= 16) {
+                rankLabel = 'RANK II: CHAIN BREAKER';
+            }
+
+            var lastDayIs404 = lastActiveDayIndex > 0 && ensureDay(lastActiveDayIndex).is404;
+
+            return {
+                currentStreak: currentStreak,
+                bestStreak: bestStreak,
+                totalDisciplinedDays: totalDisciplinedDays,
+                rankLabel: rankLabel,
+                lastDayIs404: lastDayIs404,
+                consecutive404: consecutive404,
+                lastActiveDayIndex: lastActiveDayIndex
+            };
+        }
+
+        function updateGlobalCounters() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var totalCompleted = 0;
+            for (var d = 1; d <= 90; d++) {
+                var dayObj = ensureDay(d);
+                var hasMoment = dayObj.moment && dayObj.moment.trim().length > 0;
+                var hasHabit = Object.values(dayObj.matrix || {}).some(function (v) { return v > 0; });
+                if (hasMoment || hasHabit || dayObj.is404) {
+                    totalCompleted++;
+                }
+            }
+
+            var metrics = computeStreakAndRankMetrics();
+
+            var wName = (state.warriorName && state.warriorName.trim()) ? state.warriorName.trim() : 'WARRIOR';
+            var wBadge = document.getElementById('header-warrior-badge');
+            if (wBadge) wBadge.textContent = wName;
+            var settingsWInput = document.getElementById('settings-warrior-name');
+            if (settingsWInput && document.activeElement !== settingsWInput) {
+                settingsWInput.value = wName;
+            }
+
+            var pct = Math.round((totalCompleted / 90) * 100);
+            document.getElementById('global-progress-badge').textContent = localizeDigits(totalCompleted) + '/' + localizeDigits(90);
+            document.getElementById('global-progress-bar').style.width = pct + '%';
+
+            document.getElementById('header-streak-badge').textContent = localizeDigits(metrics.currentStreak) + dict.dayUnit;
+            document.getElementById('banner-streak-val').innerHTML =
+                localizeDigits(metrics.currentStreak) + dict.dayUnit +
+                ' <span class="text-[10px] text-gray-500 font-normal">(' + dict.bestLabel + ': ' + localizeDigits(metrics.bestStreak) + ')</span>';
+            document.getElementById('story-rank-badge').textContent = metrics.rankLabel;
+
+            var alertEl = document.getElementById('never-miss-twice-alert');
+            var alertMsg = document.getElementById('never-miss-twice-msg');
+            if (metrics.consecutive404 >= 2) {
+                alertEl.classList.remove('hidden');
+                alertMsg.textContent = dict.alert2x404.replace('{count}', localizeDigits(metrics.consecutive404));
+            } else if (metrics.lastDayIs404) {
+                alertEl.classList.remove('hidden');
+                alertMsg.textContent = dict.alert1x404.replace('{day}', localizeDigits(String(metrics.lastActiveDayIndex).padStart(2, '0')));
+            } else {
+                alertEl.classList.add('hidden');
+            }
+
+            [1, 2, 3].forEach(function (ch) {
+                var btn = document.getElementById('ch-btn-' + ch);
+                btn.textContent = dict.chPrefix + ' ' + localizeDigits(ch);
+                if (ch === state.activeChapter) {
+                    btn.className = 'chapter-active px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border';
+                } else {
+                    btn.className = 'px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-bold text-gray-400 hover:text-white transition-all border border-transparent';
+                }
+            });
+
+            var info = CHAPTER_INFO[state.activeChapter];
+            document.getElementById('banner-chapter-badge').textContent = info.badge;
+            document.getElementById('banner-chapter-title').textContent = currentLang === 'en' ? info.enTitle : info.arTitle;
+            document.getElementById('banner-chapter-desc').textContent = currentLang === 'en' ? info.enDesc : info.arDesc;
+
+            var chDone = 0;
+            var ch404 = 0;
+            var sleepSum = 0;
+            var sleepCount = 0;
+
+            for (var i = 0; i < 30; i++) {
+                var gDay = info.startDay + i;
+                var dObj = ensureDay(gDay);
+                var hasAct = (dObj.moment && dObj.moment.trim().length > 0) || Object.values(dObj.matrix || {}).some(function (v) { return v > 0; });
+                if (hasAct || dObj.is404) chDone++;
+                if (dObj.is404) ch404++;
+                if (dObj.sleepLogged && dObj.sleep) {
+                    sleepSum += Number(dObj.sleep);
+                    sleepCount++;
+                }
+            }
+
+            document.getElementById('banner-done-count').textContent = localizeDigits(chDone) + '/' + localizeDigits(30);
+            document.getElementById('banner-404-count').textContent = localizeDigits(ch404);
+            document.getElementById('banner-avg-sleep').textContent = sleepCount > 0
+                ? localizeDigits((sleepSum / sleepCount).toFixed(1)) + dict.hourUnit
+                : localizeDigits('0.0') + dict.hourUnit;
+        }
+
+        function renderDailyLines() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var container = document.getElementById('daily-lines-list');
+            var startDay = CHAPTER_INFO[state.activeChapter].startDay;
+            var html = '';
+
+            for (var i = 0; i < 30; i++) {
+                var localNum = localizeDigits(String(i + 1).padStart(2, '0'));
+                var gDay = startDay + i;
+                var d = ensureDay(gDay);
+
+                var habitsCompleted = 0;
+                state.habits.forEach(function (h) {
+                    var val = (d.matrix && d.matrix[h.id]) || 0;
+                    if (val === 2) habitsCompleted += 1;
+                    else if (val === 1) habitsCompleted += 0.5;
+                });
+
+                var rowBg = d.is404 ? 'bg-crimson-900/20 border-crimson-600/40' : 'hover:bg-white/[0.015] border-ruled';
+                var textStyle = d.is404 ? 'text-crimson-500 font-mono tracking-wider' : 'text-gray-100';
+
+                var wakeLabel = dict.wakeDefault;
+                var wakeCls = 'bg-obsidian text-gray-500 border-graphite hover:text-gray-200';
+                if (d.wakeStatus === 'early') {
+                    wakeLabel = dict.wakeEarly;
+                    wakeCls = 'bg-emerald-950/80 text-emerald-400 border-emerald-600/50';
+                } else if (d.wakeStatus === 'late') {
+                    wakeLabel = dict.wakeLate;
+                    wakeCls = 'bg-amber-950/80 text-amber-400 border-amber-600/50';
+                }
+
+                var sleepLabel = d.sleepLogged
+                    ? (d.sleep === 9 ? localizeDigits('9') + dict.hourUnit + '+' : localizeDigits(d.sleep) + dict.hourUnit)
+                    : dict.sleepUntracked;
+                var sleepCls = d.sleepLogged
+                    ? 'bg-charcoal text-white border-graphite hover:border-crimson-600'
+                    : 'bg-obsidian text-gray-600 border-graphite hover:text-gray-300';
+
+                var phText = d.is404 ? dict.moment404Placeholder : dict.momentPlaceholder;
+                var badge404 = localizeDigits('404');
+
+                html += '<div class="group flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2.5 px-2 sm:px-3 py-2 border-b ' + rowBg + ' transition-colors">' +
+                    '<span class="font-mono text-xs font-bold ' + (d.is404 ? 'text-crimson-500' : 'text-gray-400') + ' w-6 shrink-0 select-none">' + localNum + '</span>' +
+                    '<span class="font-mono text-[10px] text-gray-600 hidden md:inline w-8 shrink-0">(' + localizeDigits(String(gDay).padStart(2, '0')) + ')</span>' +
+                    '<input type="text" value="' + escapeAttr(d.moment || '') + '" onchange="updateDayMoment(' + gDay + ', this.value)" placeholder="' + escapeAttr(phText) + '" class="flex-1 min-w-[140px] bg-transparent text-xs sm:text-sm ' + textStyle + ' placeholder-gray-700 focus:outline-none focus:text-white py-0.5">' +
+                    '<div class="flex items-center gap-1.5 mr-auto sm:mr-0 shrink-0">' +
+                        '<button type="button" onclick="cycleWakeStatus(' + gDay + ')" class="px-2 py-1 rounded-lg text-[10px] font-bold border transition-all ' + wakeCls + '">' + wakeLabel + '</button>' +
+                        '<button type="button" onclick="cycleSleepPoint(' + gDay + ')" class="px-2 py-1 rounded-lg font-mono text-[10px] font-bold border transition-all ' + sleepCls + '">' + sleepLabel + '</button>' +
+                        '<span class="font-mono text-[10px] px-1.5 py-1 rounded-lg bg-obsidian border border-graphite text-gray-400">' + localizeDigits(habitsCompleted) + '/' + localizeDigits(state.habits.length) + '</span>' +
+                        '<button type="button" onclick="toggle404(' + gDay + ')" class="px-2 py-1 rounded-lg font-mono text-[10px] font-black border transition-all ' +
+                            (d.is404 ? 'bg-crimson-600 text-white border-crimson-500 shadow-crimson-sm' : 'bg-obsidian text-gray-500 border-graphite hover:text-crimson-500 hover:border-crimson-600') +
+                        '">' + badge404 + '</button>' +
+                    '</div>' +
+                '</div>';
+            }
+
+            container.innerHTML = html;
+        }
+
+        function cycleWakeStatus(globalDay) {
+            var d = ensureDay(globalDay);
+            var order = ['none', 'early', 'late'];
+            var nextIdx = (order.indexOf(d.wakeStatus || 'none') + 1) % order.length;
+            d.wakeStatus = order[nextIdx];
+            saveState();
+            renderDailyLines();
+            renderSleepGraph();
+            renderSleepDisciplineCorrelation();
+        }
+
+        function updateDayMoment(globalDay, val) {
+            var d = ensureDay(globalDay);
+            d.moment = val;
+            saveState();
+        }
+
+        function toggle404(globalDay) {
+            var d = ensureDay(globalDay);
+            d.is404 = !d.is404;
+            if (d.is404 && !d.moment.trim()) {
+                d.moment = 'Not Found 404';
+            } else if (!d.is404 && d.moment === 'Not Found 404') {
+                d.moment = '';
+            }
+            saveState();
+            renderDailyLines();
+            renderSleepGraph();
+            renderMiniCalendar();
+        }
+
+        function renderHabitMatrix() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var headEl = document.getElementById('habit-matrix-head');
+            var bodyEl = document.getElementById('habit-matrix-body');
+            var startDay = CHAPTER_INFO[state.activeChapter].startDay;
+
+            var headHtml = '<tr><th class="sticky right-0 z-20 bg-obsidian text-right py-2.5 px-3 font-bold text-gray-300 border-b border-l border-graphite min-w-[175px] sm:min-w-[210px]">' + dict.habitCol + '</th>';
+            for (var i = 1; i <= 30; i++) {
+                headHtml += '<th class="py-2 px-1 text-center font-mono text-[10px] text-gray-400 border-b border-graphite min-w-[26px]">' + localizeDigits(String(i).padStart(2, '0')) + '</th>';
+            }
+            headHtml += '<th class="py-2 px-2 text-center font-mono text-[10px] text-crimson-500 border-b border-r border-graphite min-w-[44px]">%</th></tr>';
+            headEl.innerHTML = headHtml;
+
+            var bodyHtml = '';
+            state.habits.forEach(function (habit, hIdx) {
+                var habitLabel = getHabitDisplayName(habit);
+                var scoreSum = 0;
+                var cellsHtml = '';
+
+                for (var i = 0; i < 30; i++) {
+                    var gDay = startDay + i;
+                    var d = ensureDay(gDay);
+                    var val = (d.matrix && d.matrix[habit.id]) || 0;
+
+                    if (val === 2) scoreSum += 1;
+                    else if (val === 1) scoreSum += 0.5;
+
+                    var markHtml = '<span class="text-gray-800 text-[10px]">·</span>';
+                    var cellBg = 'hover:bg-charcoal';
+
+                    if (val === 2) {
+                        markHtml = '<span class="font-mono font-black text-xs text-white">X</span>';
+                        cellBg = 'bg-crimson-600/20 border-crimson-600/30 hover:bg-crimson-600/35';
+                    } else if (val === 1) {
+                        markHtml = '<span class="font-mono font-black text-xs text-crimson-500">/</span>';
+                        cellBg = 'bg-charcoal hover:bg-graphite';
+                    }
+
+                    cellsHtml += '<td class="p-0.5 text-center border-b border-ruled">' +
+                        '<button type="button" onclick="cycleHabitCell(' + gDay + ', \'' + habit.id + '\')" class="w-6 h-6 rounded flex items-center justify-center transition-all ' + cellBg + '" title="' + escapeAttr(habitLabel) + ' - ' + localizeDigits(String(i + 1).padStart(2, '0')) + '">' +
+                        markHtml + '</button></td>';
+                }
+
+                var pct = Math.round((scoreSum / 30) * 100);
+                bodyHtml += '<tr class="group">' +
+                    '<td class="sticky right-0 z-10 bg-obsidian group-hover:bg-charcoal py-1.5 px-3 border-b border-l border-graphite transition-colors">' +
+                    '<div class="flex items-center justify-between gap-2">' +
+                    '<span class="text-[11px] sm:text-xs font-semibold text-gray-200 truncate" title="' + escapeAttr(habitLabel) + '">' +
+                    '<span class="font-mono text-[10px] text-crimson-600 ml-1">' + localizeDigits(String(hIdx + 1).padStart(2, '0')) + '.</span>' + escapeHtml(habitLabel) + '</span>' +
+                    (state.habits.length > 1 ? '<button type="button" onclick="removeHabit(\'' + habit.id + '\')" class="opacity-0 group-hover:opacity-100 text-gray-600 hover:text-crimson-500 text-[10px] transition-opacity" title="✕">✕</button>' : '') +
+                    '</div></td>' + cellsHtml +
+                    '<td class="py-1.5 px-2 text-center font-mono text-[10px] font-bold border-b border-r border-graphite ' + (pct >= 70 ? 'text-white' : 'text-gray-400') + '">' + localizeDigits(pct) + '%</td></tr>';
+            });
+
+            bodyEl.innerHTML = bodyHtml;
+        }
+
+        function cycleHabitCell(globalDay, habitId) {
+            var d = ensureDay(globalDay);
+            if (!d.matrix) d.matrix = {};
+            var current = d.matrix[habitId] || 0;
+            d.matrix[habitId] = current === 0 ? 2 : (current === 2 ? 1 : 0);
+            saveState();
+            renderHabitMatrix();
+            renderDailyLines();
+            renderSleepDisciplineCorrelation();
+            renderMiniCalendar();
+            renderWeeklyCheckpoints();
+        }
+
+        function addCustomHabit(e) {
+            e.preventDefault();
+            var inp = document.getElementById('new-habit-input');
+            var name = inp.value.trim();
+            if (!name) return;
+            state.habits.push({ id: 'h_' + Date.now(), name: name, arName: name, enName: name });
+            inp.value = '';
+            saveState();
+            renderHabitMatrix();
+            renderDailyLines();
+            showToast(UI_TEXT[currentLang].habitAdded);
+        }
+
+        function removeHabit(habitId) {
+            state.habits = state.habits.filter(function (h) { return h.id !== habitId; });
+            saveState();
+            renderHabitMatrix();
+            renderDailyLines();
+        }
+
+        function initSleepDropdowns() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var daySel = document.getElementById('sleep-day-select');
+            var hrsSel = document.getElementById('sleep-hours-select');
+            var prevDay = daySel.value;
+            var startDay = CHAPTER_INFO[state.activeChapter].startDay;
+            var opts = '';
+            for (var i = 0; i < 30; i++) {
+                var gDay = startDay + i;
+                opts += '<option value="' + gDay + '">' + dict.sleepDayOption + ' ' + localizeDigits(String(i + 1).padStart(2, '0')) + '</option>';
+            }
+            daySel.innerHTML = opts;
+            if (prevDay) daySel.value = prevDay;
+
+            if (hrsSel && hrsSel.options.length === 6) {
+                var labels = [4, 5, 6, 7, 8, 9];
+                for (var k = 0; k < labels.length; k++) {
+                    var hVal = labels[k];
+                    hrsSel.options[k].text = hVal === 9
+                        ? localizeDigits('9') + dict.hourUnit + '+'
+                        : localizeDigits(hVal) + dict.hourUnit;
+                }
+            }
+            syncSleepSelect();
+        }
+
+        function syncSleepSelect() {
+            var daySel = document.getElementById('sleep-day-select');
+            if (!daySel || !daySel.value) return;
+            var gDay = Number(daySel.value);
+            var d = ensureDay(gDay);
+            document.getElementById('sleep-hours-select').value = d.sleep || 7;
+        }
+
+        function updateSleepFromSelect() {
+            var gDay = Number(document.getElementById('sleep-day-select').value);
+            var hrs = Number(document.getElementById('sleep-hours-select').value);
+            var d = ensureDay(gDay);
+            d.sleep = hrs;
+            d.sleepLogged = true;
+            saveState();
+            renderDailyLines();
+            renderSleepGraph();
+            renderSleepDisciplineCorrelation();
+        }
+
+        function cycleSleepPoint(globalDay) {
+            var d = ensureDay(globalDay);
+            if (!d.sleepLogged) {
+                d.sleep = 7;
+                d.sleepLogged = true;
+            } else {
+                var current = Number(d.sleep) || 7;
+                d.sleep = current >= 9 ? 4 : current + 1;
+            }
+            saveState();
+            renderDailyLines();
+            renderSleepGraph();
+            renderSleepDisciplineCorrelation();
+            syncSleepSelect();
+        }
+
+        function renderSleepGraph() {
+            var svg = document.getElementById('sleep-svg-chart');
+            var startDay = CHAPTER_INFO[state.activeChapter].startDay;
+
+            var leftPad = 42;
+            var rightPad = 16;
+            var topPad = 22;
+            var bottomPad = 28;
+            var width = 780;
+            var height = 195;
+            var plotW = width - leftPad - rightPad;
+            var plotH = height - topPad - bottomPad;
+
+            var yLevels = [9, 8, 7, 6, 5, 4];
+            var getY = function (hrs) {
+                var clamped = Math.max(4, Math.min(9, hrs));
+                var ratio = (9 - clamped) / 5;
+                return topPad + ratio * plotH;
+            };
+            var getX = function (idx) {
+                return leftPad + (idx / 29) * plotW;
+            };
+
+            var svgContent = '';
+
+            yLevels.forEach(function (lvl) {
+                var y = getY(lvl);
+                var yTxt = localizeDigits(lvl) + (lvl === 9 ? '+' : '');
+                svgContent += '<line x1="' + leftPad + '" y1="' + y + '" x2="' + (width - rightPad) + '" y2="' + y + '" stroke="#1f2028" stroke-dasharray="3,3" stroke-width="1"/>' +
+                    '<text x="' + (leftPad - 8) + '" y="' + (y + 3) + '" text-anchor="end" fill="#6b7280" font-family="JetBrains Mono, monospace" font-size="10">' + yTxt + '</text>';
+            });
+
+            svgContent += '<line x1="' + leftPad + '" y1="' + topPad + '" x2="' + leftPad + '" y2="' + (height - bottomPad) + '" stroke="#374151" stroke-width="1.5"/>' +
+                '<line x1="' + leftPad + '" y1="' + (height - bottomPad) + '" x2="' + (width - rightPad) + '" y2="' + (height - bottomPad) + '" stroke="#374151" stroke-width="1.5"/>';
+
+            var points = [];
+            for (var i = 0; i < 30; i++) {
+                var gDay = startDay + i;
+                var d = ensureDay(gDay);
+                var hrs = Number(d.sleep) || 7;
+                var x = getX(i);
+                var y = getY(hrs);
+                points.push({
+                    x: x,
+                    y: y,
+                    hrs: hrs,
+                    gDay: gDay,
+                    idx: i,
+                    is404: d.is404,
+                    logged: !!d.sleepLogged,
+                    wakeStatus: d.wakeStatus || 'none'
+                });
+            }
+
+            var loggedPoints = points.filter(function (p) { return p.logged; });
+            if (loggedPoints.length >= 2) {
+                var polyCoords = loggedPoints.map(function (p) { return p.x + ',' + p.y; }).join(' ');
+                svgContent += '<polyline fill="none" stroke="#dc2626" stroke-width="2" points="' + polyCoords + '"/>';
+            }
+
+            points.forEach(function (p) {
+                if ((p.idx + 1) % 2 === 1 || p.idx === 29) {
+                    svgContent += '<text x="' + p.x + '" y="' + (height - 8) + '" text-anchor="middle" fill="#6b7280" font-family="JetBrains Mono, monospace" font-size="9">' + localizeDigits(String(p.idx + 1).padStart(2, '0')) + '</text>';
+                }
+
+                var dotFill = p.logged ? '#ffffff' : '#262630';
+                var dotStroke = p.logged ? '#dc2626' : '#4b5563';
+                var wakeText = 'غير محدد';
+
+                if (p.wakeStatus === 'early') {
+                    dotFill = '#34d399';
+                    dotStroke = '#059669';
+                    wakeText = 'صحيت بدري ☀️';
+                } else if (p.wakeStatus === 'late') {
+                    dotFill = '#fbbf24';
+                    dotStroke = '#d97706';
+                    wakeText = 'صحيت متأخر 🌙';
+                }
+
+                if (p.is404) {
+                    dotFill = '#dc2626';
+                    dotStroke = '#ffffff';
+                }
+
+                var hasIndicator = p.logged || p.wakeStatus !== 'none' || p.is404;
+                var topMarker = '';
+                if (p.wakeStatus === 'early') {
+                    topMarker = '<text x="' + p.x + '" y="' + (topPad - 7) + '" text-anchor="middle" fill="#34d399" font-size="8">☀</text>';
+                } else if (p.wakeStatus === 'late') {
+                    topMarker = '<text x="' + p.x + '" y="' + (topPad - 7) + '" text-anchor="middle" fill="#fbbf24" font-size="8">☾</text>';
+                }
+
+                svgContent += '<g class="cursor-pointer" onclick="cycleSleepPoint(' + p.gDay + ')">' +
+                    '<title>يوم ' + String(p.idx + 1).padStart(2, '0') + ' | النوم: ' + (p.logged ? p.hrs + 'h' : 'غير مسجل') + ' | الصحيان: ' + wakeText + ' (اضغط لتغيير ساعات النوم)</title>' +
+                    topMarker +
+                    '<circle cx="' + p.x + '" cy="' + p.y + '" r="8" fill="transparent"/>' +
+                    '<circle cx="' + p.x + '" cy="' + p.y + '" r="' + (hasIndicator ? '4.5' : '3') + '" fill="' + dotFill + '" stroke="' + dotStroke + '" stroke-width="1.8"/>' +
+                '</g>';
+            });
+
+            svg.innerHTML = svgContent;
+        }
+
+        function renderSleepDisciplineCorrelation() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var barsContainer = document.getElementById('sleep-discipline-bars');
+            var wakeBox = document.getElementById('wake-comparison-box');
+            var insightEl = document.getElementById('optimal-sleep-insight');
+            if (!barsContainer || !insightEl) return;
+
+            var buckets = {
+                4: { totalPct: 0, count: 0 },
+                5: { totalPct: 0, count: 0 },
+                6: { totalPct: 0, count: 0 },
+                7: { totalPct: 0, count: 0 },
+                8: { totalPct: 0, count: 0 },
+                9: { totalPct: 0, count: 0 }
+            };
+
+            var earlyStats = { totalPct: 0, count: 0 };
+            var lateStats = { totalPct: 0, count: 0 };
+
+            var totalHabits = state.habits.length || 1;
+            for (var d = 1; d <= 90; d++) {
+                var dayObj = ensureDay(d);
+                var score = 0;
+                state.habits.forEach(function (h) {
+                    var val = (dayObj.matrix && dayObj.matrix[h.id]) || 0;
+                    if (val === 2) score += 1;
+                    else if (val === 1) score += 0.5;
+                });
+                var dayPct = (score / totalHabits) * 100;
+
+                if (dayObj.sleepLogged) {
+                    var hrs = Math.max(4, Math.min(9, Number(dayObj.sleep) || 7));
+                    buckets[hrs].totalPct += dayPct;
+                    buckets[hrs].count += 1;
+                }
+
+                if (dayObj.wakeStatus === 'early') {
+                    earlyStats.totalPct += dayPct;
+                    earlyStats.count += 1;
+                } else if (dayObj.wakeStatus === 'late') {
+                    lateStats.totalPct += dayPct;
+                    lateStats.count += 1;
+                }
+            }
+
+            var bestHrs = null;
+            var bestAvg = -1;
+            var html = '';
+
+            [4, 5, 6, 7, 8, 9].forEach(function (h) {
+                var b = buckets[h];
+                var avg = b.count > 0 ? Math.round(b.totalPct / b.count) : 0;
+                if (b.count > 0 && avg > bestAvg) {
+                    bestAvg = avg;
+                    bestHrs = h;
+                }
+                var label = h === 9
+                    ? localizeDigits('9') + dict.hourUnit + '+'
+                    : localizeDigits(h) + dict.hourUnit;
+                var barHeight = b.count > 0 ? Math.max(12, avg) : 6;
+                var barColor = b.count > 0 ? (avg >= 70 ? 'bg-crimson-600' : 'bg-gray-300') : 'bg-charcoal';
+
+                html += '<div class="bg-obsidian border border-graphite rounded-xl p-2 flex flex-col items-center justify-end gap-1.5 h-28">' +
+                    '<span class="font-mono text-[10px] font-bold ' + (b.count > 0 ? 'text-white' : 'text-gray-600') + '">' + (b.count > 0 ? localizeDigits(avg) + '%' : '—') + '</span>' +
+                    '<div class="w-full max-w-[26px] h-14 bg-charcoal/50 rounded-md flex items-end justify-center overflow-hidden p-0.5">' +
+                        '<div class="w-full rounded-sm transition-all duration-300 ' + barColor + '" style="height: ' + barHeight + '%"></div>' +
+                    '</div>' +
+                    '<span class="font-mono text-[10px] font-black text-crimson-500">' + label + '</span>' +
+                '</div>';
+            });
+
+            barsContainer.innerHTML = html;
+
+            if (wakeBox) {
+                var earlyAvg = earlyStats.count > 0 ? Math.round(earlyStats.totalPct / earlyStats.count) : 0;
+                var lateAvg = lateStats.count > 0 ? Math.round(lateStats.totalPct / lateStats.count) : 0;
+
+                wakeBox.innerHTML =
+                    '<div class="bg-obsidian border border-emerald-600/30 rounded-xl px-3 py-2.5 flex items-center justify-between">' +
+                        '<div class="flex items-center gap-2">' +
+                            '<span class="text-sm">☀️</span>' +
+                            '<div>' +
+                                '<span class="block text-xs font-bold text-emerald-400">' + dict.earlyDaysTitle.replace('{count}', localizeDigits(earlyStats.count)) + '</span>' +
+                                '<span class="text-[10px] text-gray-400">' + dict.avgHabitsSub + '</span>' +
+                            '</div>' +
+                        '</div>' +
+                        '<span class="font-mono text-sm font-black text-white">' + (earlyStats.count > 0 ? localizeDigits(earlyAvg) + '%' : '—') + '</span>' +
+                    '</div>' +
+                    '<div class="bg-obsidian border border-amber-600/30 rounded-xl px-3 py-2.5 flex items-center justify-between">' +
+                        '<div class="flex items-center gap-2">' +
+                            '<span class="text-sm">🌙</span>' +
+                            '<div>' +
+                                '<span class="block text-xs font-bold text-amber-400">' + dict.lateDaysTitle.replace('{count}', localizeDigits(lateStats.count)) + '</span>' +
+                                '<span class="text-[10px] text-gray-400">' + dict.avgHabitsSub + '</span>' +
+                            '</div>' +
+                        '</div>' +
+                        '<span class="font-mono text-sm font-black text-white">' + (lateStats.count > 0 ? localizeDigits(lateAvg) + '%' : '—') + '</span>' +
+                    '</div>';
+            }
+
+            if (bestHrs !== null) {
+                var bestHrsStr = bestHrs === 9
+                    ? localizeDigits('9') + dict.hourUnit + '+'
+                    : localizeDigits(bestHrs) + dict.hourUnit;
+                insightEl.innerHTML = dict.corrBest
+                    .replace('{hrs}', bestHrsStr)
+                    .replace('{pct}', localizeDigits(bestAvg));
+            } else {
+                insightEl.textContent = dict.corrPrompt;
+            }
+        }
+
+        function renderWeeklyCheckpoints() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var grid = document.getElementById('weekly-checkpoints-grid');
+            if (!grid) return;
+            var ch = state.activeChapter;
+            var startDay = CHAPTER_INFO[ch].startDay;
+
+            var weeks = [
+                { num: 1, s: '01', e: '07', offsetStart: 0, offsetEnd: 6 },
+                { num: 2, s: '08', e: '14', offsetStart: 7, offsetEnd: 13 },
+                { num: 3, s: '15', e: '21', offsetStart: 14, offsetEnd: 20 },
+                { num: 4, s: '22', e: '30', offsetStart: 21, offsetEnd: 29 }
+            ];
+
+            var html = '';
+            weeks.forEach(function (w) {
+                var key = 'ch' + ch + '_w' + w.num;
+                var rev = state.weeklyReviews[key] || { win: '', fix: '' };
+
+                var daysCount = w.offsetEnd - w.offsetStart + 1;
+                var totalHabits = state.habits.length || 1;
+                var scoreSum = 0;
+                var count404 = 0;
+
+                for (var off = w.offsetStart; off <= w.offsetEnd; off++) {
+                    var dObj = ensureDay(startDay + off);
+                    if (dObj.is404) count404++;
+                    state.habits.forEach(function (h) {
+                        var v = (dObj.matrix && dObj.matrix[h.id]) || 0;
+                        if (v === 2) scoreSum += 1;
+                        else if (v === 1) scoreSum += 0.5;
+                    });
+                }
+
+                var weekPct = Math.round((scoreSum / (daysCount * totalHabits)) * 100);
+                var wTitle = dict.weekCardTitle
+                    .replace('{num}', localizeDigits(w.num))
+                    .replace('{start}', localizeDigits(w.s))
+                    .replace('{end}', localizeDigits(w.e));
+
+                html += '<div class="bg-void border border-graphite rounded-xl p-3.5 flex flex-col gap-2.5">' +
+                    '<div class="flex items-center justify-between border-b border-graphite pb-2">' +
+                        '<span class="text-xs font-black text-white">' + wTitle + '</span>' +
+                        '<div class="flex items-center gap-1.5">' +
+                            '<span class="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded bg-charcoal text-white border border-graphite">' + localizeDigits(weekPct) + '%</span>' +
+                            (count404 > 0 ? '<span class="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded bg-crimson-900/40 text-crimson-500 border border-crimson-600/40">' + localizeDigits(count404) + '×' + localizeDigits('404') + '</span>' : '') +
+                        '</div>' +
+                    '</div>' +
+                    '<div>' +
+                        '<label class="block text-[10px] font-bold text-gray-400 mb-1">' + dict.weekWinLabel + '</label>' +
+                        '<input type="text" value="' + escapeAttr(rev.win || '') + '" onchange="saveWeeklyReview(\'' + key + '\', \'win\', this.value)" placeholder="' + escapeAttr(dict.weekWinPh) + '" class="w-full bg-obsidian border border-graphite rounded-lg px-2.5 py-1.5 text-xs text-white placeholder-gray-600 focus:outline-none focus:border-crimson-600">' +
+                    '</div>' +
+                    '<div>' +
+                        '<label class="block text-[10px] font-bold text-gray-400 mb-1">' + dict.weekFixLabel + '</label>' +
+                        '<input type="text" value="' + escapeAttr(rev.fix || '') + '" onchange="saveWeeklyReview(\'' + key + '\', \'fix\', this.value)" placeholder="' + escapeAttr(dict.weekFixPh) + '" class="w-full bg-obsidian border border-graphite rounded-lg px-2.5 py-1.5 text-xs text-gray-200 placeholder-gray-600 focus:outline-none focus:border-crimson-600">' +
+                    '</div>' +
+                '</div>';
+            });
+
+            grid.innerHTML = html;
+        }
+
+        function saveWeeklyReview(key, field, value) {
+            if (!state.weeklyReviews[key]) state.weeklyReviews[key] = { win: '', fix: '' };
+            state.weeklyReviews[key][field] = value;
+            saveState();
+        }
+
+        function renderMiniCalendar() {
+            var grid = document.getElementById('mini-calendar-grid');
+            var startDay = CHAPTER_INFO[state.activeChapter].startDay;
+            var html = '';
+
+            for (var i = 0; i < 30; i++) {
+                var gDay = startDay + i;
+                var d = ensureDay(gDay);
+                var hasActivity = (d.moment && d.moment.trim().length > 0) || Object.values(d.matrix || {}).some(function (v) { return v > 0; });
+
+                var styleCls = 'bg-void border-graphite text-gray-500';
+                if (d.is404) {
+                    styleCls = 'bg-crimson-600/20 border-crimson-600 text-crimson-500 font-black';
+                } else if (hasActivity) {
+                    styleCls = 'bg-crimson-600 text-white border-crimson-500 font-black shadow-crimson-sm';
+                }
+
+                html += '<button type="button" onclick="toggle404(' + gDay + ')" class="aspect-square rounded-lg border font-mono text-xs flex items-center justify-center transition-all hover:scale-105 ' + styleCls + '">' +
+                    localizeDigits(String(i + 1).padStart(2, '0')) + '</button>';
+            }
+            grid.innerHTML = html;
+
+            ['mind', 'body', 'soul'].forEach(function (p) {
+                var btn = document.getElementById('pillar-' + p);
+                if (!btn) return;
+                if (state.pillars[p]) {
+                    btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-mono font-bold border border-crimson-600 bg-crimson-600 text-white shadow-crimson-sm transition-all';
+                } else {
+                    btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-mono font-bold border border-graphite bg-void text-gray-400 hover:border-crimson-600 hover:text-white transition-all';
+                }
+            });
+
+            document.getElementById('chapter-cloud-notes').value = state.chapterNotes[state.activeChapter] || '';
+        }
+
+        function togglePillar(p) {
+            state.pillars[p] = !state.pillars[p];
+            saveState();
+            renderMiniCalendar();
+        }
+
+        function saveChapterNotes(val) {
+            state.chapterNotes[state.activeChapter] = val;
+            saveState();
+        }
+
+        function renderGoalsHierarchy() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            ['weekly', 'monthly', 'quarter'].forEach(function (scope) {
+                var listEl = document.getElementById('goals-list-' + scope);
+                var items = state.goals[scope] || [];
+                if (items.length === 0) {
+                    listEl.innerHTML = '<p class="text-[11px] text-gray-600 py-1">' + dict.noGoals + '</p>';
+                    return;
+                }
+                listEl.innerHTML = items.map(function (g) {
+                    return '<div class="flex items-center justify-between gap-2 bg-void border border-graphite px-3 py-2 rounded-xl group">' +
+                        '<button type="button" onclick="toggleGoalItem(\'' + scope + '\', \'' + g.id + '\')" class="flex items-center gap-2.5 text-right flex-1">' +
+                        '<span class="w-4 h-4 rounded flex items-center justify-center border text-[10px] ' + (g.done ? 'bg-crimson-600 border-crimson-600 text-white' : 'border-gray-600') + '">' + (g.done ? '✓' : '') + '</span>' +
+                        '<span class="text-xs ' + (g.done ? 'line-through text-gray-500' : 'text-gray-200') + '">' + escapeHtml(g.text) + '</span>' +
+                        '</button>' +
+                        '<button type="button" onclick="deleteGoalItem(\'' + scope + '\', \'' + g.id + '\')" class="opacity-0 group-hover:opacity-100 text-gray-600 hover:text-crimson-500 text-xs transition-opacity">✕</button>' +
+                    '</div>';
+                }).join('');
+            });
+        }
+
+        function addGoalItem(e, scope) {
+            e.preventDefault();
+            var inp = document.getElementById('goal-input-' + scope);
+            var text = inp.value.trim();
+            if (!text) return;
+            state.goals[scope].push({ id: 'g_' + Date.now(), text: text, done: false });
+            inp.value = '';
+            saveState();
+            renderGoalsHierarchy();
+        }
+
+        function toggleGoalItem(scope, id) {
+            var item = state.goals[scope].find(function (g) { return g.id === id; });
+            if (item) item.done = !item.done;
+            saveState();
+            renderGoalsHierarchy();
+        }
+
+        function deleteGoalItem(scope, id) {
+            state.goals[scope] = state.goals[scope].filter(function (g) { return g.id !== id; });
+            saveState();
+            renderGoalsHierarchy();
+        }
+
+        function renderLibrary() {
+            var dict = UI_TEXT[currentLang] || UI_TEXT.ar;
+            var booksEl = document.getElementById('books-list');
+            var podsEl = document.getElementById('podcasts-list');
+
+            if (state.books.length === 0) {
+                booksEl.innerHTML = '<p class="text-xs text-gray-600 text-center py-4">' + dict.noBooks + '</p>';
+            } else {
+                booksEl.innerHTML = state.books.map(function (b) {
+                    return '<div class="bg-void border border-graphite rounded-xl p-3 space-y-1.5 group">' +
+                        '<div class="flex items-start justify-between gap-2">' +
+                        '<div><h4 class="text-xs font-bold text-white">' + escapeHtml(b.title) + '</h4>' +
+                        (b.author ? '<p class="text-[11px] text-gray-400">' + escapeHtml(b.author) + '</p>' : '') + '</div>' +
+                        '<div class="flex items-center gap-1.5">' +
+                        '<button type="button" onclick="cycleBookStatus(\'' + b.id + '\')" class="px-2 py-0.5 rounded text-[10px] font-bold border ' + (b.status === 'done' ? 'bg-crimson-600/20 text-crimson-500 border-crimson-600/40' : 'bg-charcoal text-gray-300 border-graphite') + '">' + (b.status === 'done' ? dict.bookDone : dict.bookReading) + '</button>' +
+                        '<button type="button" onclick="deleteBook(\'' + b.id + '\')" class="opacity-0 group-hover:opacity-100 text-gray-600 hover:text-crimson-500 text-xs px-1">✕</button>' +
+                        '</div></div>' +
+                        (b.takeaway ? '<p class="text-[11px] text-gray-300 bg-charcoal/60 px-2.5 py-1.5 rounded-lg border-r-2 border-crimson-600">"' + escapeHtml(b.takeaway) + '"</p>' : '') +
+                    '</div>';
+                }).join('');
+            }
+
+            if (state.podcasts.length === 0) {
+                podsEl.innerHTML = '<p class="text-xs text-gray-600 text-center py-4">' + dict.noPods + '</p>';
+            } else {
+                podsEl.innerHTML = state.podcasts.map(function (p) {
+                    return '<div class="bg-void border border-graphite rounded-xl p-3 space-y-1.5 group">' +
+                        '<div class="flex items-start justify-between gap-2">' +
+                        '<div><h4 class="text-xs font-bold text-white">' + escapeHtml(p.title) + '</h4>' +
+                        (p.show ? '<p class="text-[11px] text-crimson-500 font-semibold">' + escapeHtml(p.show) + '</p>' : '') + '</div>' +
+                        '<div class="flex items-center gap-1.5">' +
+                        '<button type="button" onclick="togglePodcastDone(\'' + p.id + '\')" class="px-2 py-0.5 rounded text-[10px] font-bold border ' + (p.done ? 'bg-crimson-600/20 text-crimson-500 border-crimson-600/40' : 'bg-charcoal text-gray-300 border-graphite') + '">' + (p.done ? dict.podDone : dict.podQueue) + '</button>' +
+                        '<button type="button" onclick="deletePodcast(\'' + p.id + '\')" class="opacity-0 group-hover:opacity-100 text-gray-600 hover:text-crimson-500 text-xs px-1">✕</button>' +
+                        '</div></div>' +
+                        (p.takeaway ? '<p class="text-[11px] text-gray-300 bg-charcoal/60 px-2.5 py-1.5 rounded-lg border-r-2 border-crimson-600">"' + escapeHtml(p.takeaway) + '"</p>' : '') +
+                    '</div>';
+                }).join('');
+            }
+        }
+
+        function addBookItem(e) {
+            e.preventDefault();
+            var title = document.getElementById('book-title').value.trim();
+            var author = document.getElementById('book-author').value.trim();
+            var takeaway = document.getElementById('book-takeaway').value.trim();
+            if (!title) return;
+            state.books.unshift({ id: 'b_' + Date.now(), title: title, author: author, status: 'reading', takeaway: takeaway });
+            document.getElementById('book-title').value = '';
+            document.getElementById('book-author').value = '';
+            document.getElementById('book-takeaway').value = '';
+            saveState();
+            renderLibrary();
+            showToast(UI_TEXT[currentLang].bookAdded);
+        }
+
+        function cycleBookStatus(id) {
+            var b = state.books.find(function (x) { return x.id === id; });
+            if (b) b.status = b.status === 'done' ? 'reading' : 'done';
+            saveState();
+            renderLibrary();
+        }
+
+        function deleteBook(id) {
+            state.books = state.books.filter(function (x) { return x.id !== id; });
+            saveState();
+            renderLibrary();
+        }
+
+        function addPodcastItem(e) {
+            e.preventDefault();
+            var title = document.getElementById('pod-title').value.trim();
+            var show = document.getElementById('pod-show').value.trim();
+            var takeaway = document.getElementById('pod-takeaway').value.trim();
+            if (!title) return;
+            state.podcasts.unshift({ id: 'p_' + Date.now(), title: title, show: show, done: true, takeaway: takeaway });
+            document.getElementById('pod-title').value = '';
+            document.getElementById('pod-show').value = '';
+            document.getElementById('pod-takeaway').value = '';
+            saveState();
+            renderLibrary();
+            showToast(UI_TEXT[currentLang].podAdded);
+        }
+
+        function togglePodcastDone(id) {
+            var p = state.podcasts.find(function (x) { return x.id === id; });
+            if (p) p.done = !p.done;
+            saveState();
+            renderLibrary();
+        }
+
+        function deletePodcast(id) {
+            state.podcasts = state.podcasts.filter(function (x) { return x.id !== id; });
+            saveState();
+            renderLibrary();
+        }
+
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function escapeAttr(str) {
+            return String(str || '').replace(/"/g, '&quot;');
+        }
+
+        function toggleSettingsModal() {
+            document.getElementById('settings-modal').classList.toggle('hidden');
+        }
+
+        function updateWarriorNameFromSettings() {
+            var inp = document.getElementById('settings-warrior-name');
+            var val = inp.value.trim();
+            if (!val) return;
+            state.warriorName = val;
+            saveState();
+            updateGlobalCounters();
+            showToast(UI_TEXT[currentLang].userUpdated + val);
+        }
+
+        var currentShareTheme = 'dark';
+
+        function openShareCardModal() {
+            document.getElementById('share-card-modal').classList.remove('hidden');
+            renderShareCardCanvas(currentShareTheme);
+        }
+
+        function closeShareCardModal() {
+            document.getElementById('share-card-modal').classList.add('hidden');
+        }
+
+        function renderShareCardCanvas(theme) {
+            currentShareTheme = theme || 'dark';
+            var canvas = document.getElementById('share-card-canvas');
+            if (!canvas) return;
+            var ctx = canvas.getContext('2d');
+            var W = canvas.width;
+            var H = canvas.height;
+
+            var bg = '#08080b';
+            var primary = '#ffffff';
+            var accent = '#dc2626';
+            var muted = '#9ca3af';
+
+            if (theme === 'crimson') {
+                bg = '#b91c1c';
+                primary = '#060608';
+                accent = '#ffffff';
+                muted = '#fecaca';
+            } else if (theme === 'paper') {
+                bg = '#f3f4f6';
+                primary = '#09090b';
+                accent = '#dc2626';
+                muted = '#4b5563';
+            }
+
+            ctx.fillStyle = bg;
+            ctx.fillRect(0, 0, W, H);
+
+            ctx.fillStyle = theme === 'paper' ? 'rgba(0,0,0,0.03)' : 'rgba(255,255,255,0.025)';
+            for (var x = 20; x < W; x += 24) {
+                for (var y = 20; y < H; y += 24) {
+                    ctx.fillRect(x, y, 2, 2);
+                }
+            }
+
+            ctx.strokeStyle = accent;
+            ctx.lineWidth = 4;
+            ctx.strokeRect(32, 32, W - 64, H - 64);
+
+            ctx.strokeStyle = primary;
+            ctx.lineWidth = 1.5;
+            ctx.strokeRect(46, 46, W - 92, H - 92);
+
+            ctx.textAlign = 'center';
+            ctx.fillStyle = accent;
+            ctx.font = '900 22px "JetBrains Mono", monospace';
+            ctx.fillText('THE REBIRTH CHALLENGE', W / 2, 115);
+
+            ctx.fillStyle = primary;
+            ctx.font = '800 34px "JetBrains Mono", monospace';
+            ctx.fillText('BAT BOY JLHL', W / 2, 162);
+
+            ctx.beginPath();
+            ctx.moveTo(160, 190);
+            ctx.lineTo(W - 160, 190);
+            ctx.strokeStyle = accent;
+            ctx.lineWidth = 3;
+            ctx.stroke();
+
+            var wName = (state.warriorName || 'WARRIOR').toUpperCase();
+            ctx.fillStyle = muted;
+            ctx.font = '700 18px "JetBrains Mono", monospace';
+            ctx.fillText('WARRIOR IDENTITY', W / 2, 250);
+
+            ctx.fillStyle = primary;
+            ctx.font = '900 44px "Cairo", "JetBrains Mono", sans-serif';
+            ctx.fillText(wName, W / 2, 305);
+
+            var metrics = computeStreakAndRankMetrics();
+            var totalCompleted = 0;
+            for (var d = 1; d <= 90; d++) {
+                var dayObj = ensureDay(d);
+                var hasM = dayObj.moment && dayObj.moment.trim().length > 0;
+                var hasH = Object.values(dayObj.matrix || {}).some(function (v) { return v > 0; });
+                if (hasM || hasH || dayObj.is404) totalCompleted++;
+            }
+
+            ctx.fillStyle = theme === 'paper' ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.04)';
+            ctx.fillRect(90, 355, W - 180, 175);
+            ctx.strokeStyle = accent;
+            ctx.lineWidth = 2;
+            ctx.strokeRect(90, 355, W - 180, 175);
+
+            ctx.fillStyle = accent;
+            ctx.font = '900 84px "JetBrains Mono", monospace';
+            ctx.fillText(String(totalCompleted).padStart(2, '0') + ' / 90', W / 2, 455);
+
+            ctx.fillStyle = primary;
+            ctx.font = '800 20px "JetBrains Mono", monospace';
+            ctx.fillText('DAYS COMPLETED', W / 2, 502);
+
+            ctx.fillStyle = accent;
+            ctx.font = '900 26px "JetBrains Mono", monospace';
+            ctx.fillText(metrics.rankLabel, W / 2, 595);
+
+            ctx.fillStyle = primary;
+            ctx.font = '800 24px "JetBrains Mono", monospace';
+            ctx.fillText('STREAK: ' + metrics.currentStreak + ' DAYS  |  BEST: ' + metrics.bestStreak + ' DAYS', W / 2, 645);
+
+            ctx.fillStyle = muted;
+            ctx.font = '700 18px "JetBrains Mono", monospace';
+            ctx.fillText('"THERE IS SOMETHING INSIDE YOU', W / 2, 735);
+            ctx.fillText('THAT WANTS TO BE BORN."', W / 2, 765);
+
+            ctx.fillStyle = accent;
+            ctx.font = '900 18px "JetBrains Mono", monospace';
+            ctx.fillText('— BAT BOY JLHL —', W / 2, 830);
+        }
+
+        function downloadShareCardPng() {
+            var canvas = document.getElementById('share-card-canvas');
+            if (!canvas) return;
+            var link = document.createElement('a');
+            link.download = 'REBIRTH_90_BATBOY_JLHL.png';
+            link.href = canvas.toDataURL('image/png');
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            showToast(UI_TEXT[currentLang].cardDownloaded);
+        }
+
+        function exportJsonBackup() {
+            var uri = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(state, null, 2));
+            var a = document.createElement('a');
+            a.href = uri;
+            a.download = 'rebirth_90days_ch' + state.activeChapter + '.json';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            showToast(UI_TEXT[currentLang].exportDone);
+        }
+
+        function renderAll() {
+            applyLanguageMode();
+            updateSoundButtonUI();
+            updateGlobalCounters();
+            applyViewLayout();
+            renderDailyLines();
+            renderHabitMatrix();
+            initSleepDropdowns();
+            renderSleepGraph();
+            renderSleepDisciplineCorrelation();
+            renderMiniCalendar();
+            renderWeeklyCheckpoints();
+            renderGoalsHierarchy();
+            renderLibrary();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function () {
+                checkActivationGate();
+                setupPwaSupport();
+                renderAll();
+                updateSyncStatusUI();
+            });
+        } else {
+            checkActivationGate();
+            setupPwaSupport();
+            renderAll();
+            updateSyncStatusUI();
+        }
+    </script>
+</body>
+</html>
